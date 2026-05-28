@@ -1,0 +1,847 @@
+[
+  {
+    "code": "2-1",
+    "title": "Organizational details",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-2",
+    "title": "Entities included in the organization’s sustainability reporting",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-3",
+    "title": "Reporting period, frequency and contact point",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-4",
+    "title": "Restatements of information",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-5",
+    "title": "External assurance",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-6",
+    "title": "Activities, value chain and other business relationships",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-7",
+    "title": "Employees",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-8",
+    "title": "Workers who are not employees",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-9",
+    "title": "Governance structure and composition",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-10",
+    "title": "Nomination and selection of the highest governance body",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-11",
+    "title": "Chair of the highest governance body",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-12",
+    "title": "Role of the highest governance body in overseeing the management of impacts",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-13",
+    "title": "Delegation of responsibility for managing impacts",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-14",
+    "title": "Role of the highest governance body in sustainability reporting",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-15",
+    "title": "Conflicts of interest",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-16",
+    "title": "Communication of critical concerns",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-17",
+    "title": "Collective knowledge of the highest governance body",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-18",
+    "title": "Evaluation of the performance of the highest governance body",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-19",
+    "title": "Remuneration policies",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-20",
+    "title": "Process to determine remuneration",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-21",
+    "title": "Annual total compensation ratio",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-22",
+    "title": "Statement on sustainable development strategy",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-23",
+    "title": "Policy commitments",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-24",
+    "title": "Embedding policy commitments",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-25",
+    "title": "Processes to remediate negative impacts",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-26",
+    "title": "Mechanisms for seeking advice and raising concerns",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-27",
+    "title": "Compliance with laws and regulations",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-28",
+    "title": "Membership associations",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-29",
+    "title": "Approach to stakeholder engagement",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "2-30",
+    "title": "Collective bargaining agreements",
+    "standard": "GRI 2: General Disclosures 2021"
+  },
+  {
+    "code": "3-1",
+    "title": "Process to determine material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "3-2",
+    "title": "List of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "101-1",
+    "title": "Policies to halt and reverse biodiversity loss",
+    "standard": "GRI 101: Biodiversity 2024"
+  },
+  {
+    "code": "101-2",
+    "title": "Management of biodiversity impacts",
+    "standard": "GRI 101: Biodiversity 2024"
+  },
+  {
+    "code": "101-3",
+    "title": "Access and benefit-sharing",
+    "standard": "GRI 101: Biodiversity 2024"
+  },
+  {
+    "code": "101-4",
+    "title": "Identification of biodiversity impacts",
+    "standard": "GRI 101: Biodiversity 2024"
+  },
+  {
+    "code": "101-5",
+    "title": "Locations with biodiversity impacts",
+    "standard": "GRI 101: Biodiversity 2024"
+  },
+  {
+    "code": "101-6",
+    "title": "Direct drivers of biodiversity loss",
+    "standard": "GRI 101: Biodiversity 2024"
+  },
+  {
+    "code": "101-7",
+    "title": "Changes to the state of biodiversity",
+    "standard": "GRI 101: Biodiversity 2024"
+  },
+  {
+    "code": "101-8",
+    "title": "Ecosystem services",
+    "standard": "GRI 101: Biodiversity 2024"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "102-1",
+    "title": "Transition plan for climate change mitigation",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "102-2",
+    "title": "Climate change adaptation plan",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "102-3",
+    "title": "Just transition",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "102-4",
+    "title": "GHG emissions reduction targets and progress",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "102-5",
+    "title": "Scope 1 GHG emissions",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "102-6",
+    "title": "Scope 2 GHG emissions",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "102-7",
+    "title": "Scope 3 GHG emissions",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "102-8",
+    "title": "GHG emissions intensity",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "102-9",
+    "title": "GHG removals in the value chain",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "102-10",
+    "title": "Carbon credits",
+    "standard": "GRI 102: Climate Change 2025"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "103-1",
+    "title": "Energy policies and commitments",
+    "standard": "GRI 103: Energy 2025"
+  },
+  {
+    "code": "103-2",
+    "title": "Energy consumption and self-generation within the organization",
+    "standard": "GRI 103: Energy 2025"
+  },
+  {
+    "code": "103-3",
+    "title": "Upstream and downstream energy consumption",
+    "standard": "GRI 103: Energy 2025"
+  },
+  {
+    "code": "103-4",
+    "title": "Energy intensity",
+    "standard": "GRI 103: Energy 2025"
+  },
+  {
+    "code": "103-5",
+    "title": "Reduction in energy consumption",
+    "standard": "GRI 103: Energy 2025"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "201-1",
+    "title": "Direct economic value generated and distributed",
+    "standard": "GRI 201: Economic Performance 2016"
+  },
+  {
+    "code": "201-2",
+    "title": "Financial implications and other risks and opportunities due to climate change",
+    "standard": "GRI 201: Economic Performance 2016"
+  },
+  {
+    "code": "201-3",
+    "title": "Defined benefit plan obligations and other retirement plans",
+    "standard": "GRI 201: Economic Performance 2016"
+  },
+  {
+    "code": "201-4",
+    "title": "Financial assistance received from government",
+    "standard": "GRI 201: Economic Performance 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "202-1",
+    "title": "Ratios of standard entry level wage by gender compared to local minimum wage",
+    "standard": "GRI 202: Market Presence 2016"
+  },
+  {
+    "code": "202-2",
+    "title": "Proportion of senior management hired from the local community",
+    "standard": "GRI 202: Market Presence 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "203-1",
+    "title": "Infrastructure investments and services supported",
+    "standard": "GRI 203: Indirect Economic Impacts 2016"
+  },
+  {
+    "code": "203-2",
+    "title": "Significant indirect economic impacts",
+    "standard": "GRI 203: Indirect Economic Impacts 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "204-1",
+    "title": "Proportion of spending on local suppliers",
+    "standard": "GRI 204: Procurement Practices 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "205-1",
+    "title": "Operations assessed for risks related to corruption",
+    "standard": "GRI 205: Anti-corruption 2016"
+  },
+  {
+    "code": "205-2",
+    "title": "Communication and training about anti-corruption policies and procedures",
+    "standard": "GRI 205: Anti-corruption 2016"
+  },
+  {
+    "code": "205-3",
+    "title": "Confirmed incidents of corruption and actions taken",
+    "standard": "GRI 205: Anti-corruption 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "206-1",
+    "title": "Legal actions for anti-competitive behavior, anti-trust, and monopoly practices",
+    "standard": "GRI 206: Anti-competitive Behavior 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "207-1",
+    "title": "Approach to tax",
+    "standard": "GRI 207: Tax 2019"
+  },
+  {
+    "code": "207-2",
+    "title": "Tax governance, control, and risk management",
+    "standard": "GRI 207: Tax 2019"
+  },
+  {
+    "code": "207-3",
+    "title": "Stakeholder engagement and management of concerns related to tax",
+    "standard": "GRI 207: Tax 2019"
+  },
+  {
+    "code": "207-4",
+    "title": "Country-by-country reporting",
+    "standard": "GRI 207: Tax 2019"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "301-1",
+    "title": "Materials used by weight or volume",
+    "standard": "GRI 301: Materials 2016"
+  },
+  {
+    "code": "301-2",
+    "title": "Recycled input materials used",
+    "standard": "GRI 301: Materials 2016"
+  },
+  {
+    "code": "301-3",
+    "title": "Reclaimed products and their packaging materials",
+    "standard": "GRI 301: Materials 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "302-1",
+    "title": "Energy consumption within the organization",
+    "standard": "GRI 302: Energy 2016"
+  },
+  {
+    "code": "302-2",
+    "title": "Energy consumption outside of the organization",
+    "standard": "GRI 302: Energy 2016"
+  },
+  {
+    "code": "302-3",
+    "title": "Energy intensity",
+    "standard": "GRI 302: Energy 2016"
+  },
+  {
+    "code": "302-4",
+    "title": "Reduction of energy consumption",
+    "standard": "GRI 302: Energy 2016"
+  },
+  {
+    "code": "302-5",
+    "title": "Reductions in energy requirements of products and services",
+    "standard": "GRI 302: Energy 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "303-1",
+    "title": "Interactions with water as a shared resource",
+    "standard": "GRI 303: Water and Effluents 2018"
+  },
+  {
+    "code": "303-2",
+    "title": "Management of water discharge-related impacts",
+    "standard": "GRI 303: Water and Effluents 2018"
+  },
+  {
+    "code": "303-3",
+    "title": "Water withdrawal",
+    "standard": "GRI 303: Water and Effluents 2018"
+  },
+  {
+    "code": "303-4",
+    "title": "Water discharge",
+    "standard": "GRI 303: Water and Effluents 2018"
+  },
+  {
+    "code": "303-5",
+    "title": "Water consumption",
+    "standard": "GRI 303: Water and Effluents 2018"
+  },
+  {
+    "code": "305-1",
+    "title": "Direct (Scope 1) GHG emissions",
+    "standard": "GRI 305: Emissions 2016"
+  },
+  {
+    "code": "305-2",
+    "title": "Energy indirect (Scope 2) GHG emissions",
+    "standard": "GRI 305: Emissions 2016"
+  },
+  {
+    "code": "305-3",
+    "title": "Other indirect (Scope 3) GHG emissions",
+    "standard": "GRI 305: Emissions 2016"
+  },
+  {
+    "code": "305-4",
+    "title": "GHG emissions intensity",
+    "standard": "GRI 305: Emissions 2016"
+  },
+  {
+    "code": "305-5",
+    "title": "Reduction of GHG emissions",
+    "standard": "GRI 305: Emissions 2016"
+  },
+  {
+    "code": "305-6",
+    "title": "Emissions of ozone-depleting substances (ODS)",
+    "standard": "GRI 305: Emissions 2016"
+  },
+  {
+    "code": "305-7",
+    "title": "Nitrogen oxides (NOx), sulfur oxides (SOx), and other significant air emissions",
+    "standard": "GRI 305: Emissions 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "306-3",
+    "title": "Significant spills",
+    "standard": "GRI 306: Effluents and Waste 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "306-1",
+    "title": "Waste generation and significant waste-related impacts",
+    "standard": "GRI 306: Waste 2020"
+  },
+  {
+    "code": "306-2",
+    "title": "Management of significant waste-related impacts",
+    "standard": "GRI 306: Waste 2020"
+  },
+  {
+    "code": "306-3",
+    "title": "Waste generated",
+    "standard": "GRI 306: Waste 2020"
+  },
+  {
+    "code": "306-4",
+    "title": "Waste diverted from disposal",
+    "standard": "GRI 306: Waste 2020"
+  },
+  {
+    "code": "306-5",
+    "title": "Waste directed to disposal",
+    "standard": "GRI 306: Waste 2020"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "308-1",
+    "title": "New suppliers that were screened using environmental criteria",
+    "standard": "GRI 308: Supplier Environmental Assessment 2016"
+  },
+  {
+    "code": "308-2",
+    "title": "Negative environmental impacts in the supply chain and actions taken",
+    "standard": "GRI 308: Supplier Environmental Assessment 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "401-1",
+    "title": "New employee hires and employee turnover",
+    "standard": "GRI 401: Employment 2016"
+  },
+  {
+    "code": "401-2",
+    "title": "Benefits provided to full-time employees that are not provided to temporary or part-time employees",
+    "standard": "GRI 401: Employment 2016"
+  },
+  {
+    "code": "401-3",
+    "title": "Parental leave",
+    "standard": "GRI 401: Employment 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "402-1",
+    "title": "Minimum notice periods regarding operational changes",
+    "standard": "GRI 402: Labor/Management Relations 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "403-1",
+    "title": "Occupational health and safety management system",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "403-2",
+    "title": "Hazard identification, risk assessment, and incident investigation",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "403-3",
+    "title": "Occupational health services",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "403-4",
+    "title": "Worker participation, consultation, and communication on occupational health and safety",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "403-5",
+    "title": "Worker training on occupational health and safety",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "403-6",
+    "title": "Promotion of worker health",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "403-7",
+    "title": "Prevention and mitigation of occupational health and safety impacts directly linked by business relationships",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "403-8",
+    "title": "Workers covered by an occupational health and safety management system",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "403-9",
+    "title": "Work-related injuries",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "403-10",
+    "title": "Work-related ill health",
+    "standard": "GRI 403: Occupational Health and Safety 2018"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "404-1",
+    "title": "Average hours of training per year per employee",
+    "standard": "GRI 404: Training and Education 2016"
+  },
+  {
+    "code": "404-2",
+    "title": "Programs for upgrading employee skills and transition assistance programs",
+    "standard": "GRI 404: Training and Education 2016"
+  },
+  {
+    "code": "404-3",
+    "title": "Percentage of employees receiving regular performance and career development reviews",
+    "standard": "GRI 404: Training and Education 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "405-1",
+    "title": "Diversity of governance bodies and employees",
+    "standard": "GRI 405: Diversity and Equal Opportunity 2016"
+  },
+  {
+    "code": "405-2",
+    "title": "Ratio of basic salary and remuneration of women to men",
+    "standard": "GRI 405: Diversity and Equal Opportunity 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "406-1",
+    "title": "Incidents of discrimination and corrective actions taken",
+    "standard": "GRI 406: Non-discrimination 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "407-1",
+    "title": "Operations and suppliers in which the right to freedom of association and collective bargaining may be at risk",
+    "standard": "GRI 407: Freedom of Association and Collective Bargaining 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "408-1",
+    "title": "Operations and suppliers at significant risk for incidents of child labor",
+    "standard": "GRI 408: Child Labor 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "409-1",
+    "title": "Operations and suppliers at significant risk for incidents of forced or compulsory labor",
+    "standard": "GRI 409: Forced or Compulsory Labor 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "410-1",
+    "title": "Security personnel trained in human rights policies or procedures",
+    "standard": "GRI 410: Security Practices 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "411-1",
+    "title": "Incidents of violations involving rights of indigenous peoples",
+    "standard": "GRI 411: Rights of Indigenous Peoples 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "413-1",
+    "title": "Operations with local community engagement, impact assessments, and development programs",
+    "standard": "GRI 413: Local Communities 2016"
+  },
+  {
+    "code": "413-2",
+    "title": "Operations with significant actual and potential negative impacts on local communities",
+    "standard": "GRI 413: Local Communities 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "414-1",
+    "title": "New suppliers that were screened using social criteria",
+    "standard": "GRI 414: Supplier Social Assessment 2016"
+  },
+  {
+    "code": "414-2",
+    "title": "Negative social impacts in the supply chain and actions taken",
+    "standard": "GRI 414: Supplier Social Assessment 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "415-1",
+    "title": "Political contributions",
+    "standard": "GRI 415: Public Policy 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "416-1",
+    "title": "Assessment of the health and safety impacts of product and service categories",
+    "standard": "GRI 416: Customer Health and Safety 2016"
+  },
+  {
+    "code": "416-2",
+    "title": "Incidents of non-compliance concerning the health and safety impacts of products and services",
+    "standard": "GRI 416: Customer Health and Safety 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "417-1",
+    "title": "Requirements for product and service information and labeling",
+    "standard": "GRI 417: Marketing and Labeling 2016"
+  },
+  {
+    "code": "417-2",
+    "title": "Incidents of non-compliance concerning product and service information and labeling",
+    "standard": "GRI 417: Marketing and Labeling 2016"
+  },
+  {
+    "code": "417-3",
+    "title": "Incidents of non-compliance concerning marketing communications",
+    "standard": "GRI 417: Marketing and Labeling 2016"
+  },
+  {
+    "code": "3-3",
+    "title": "Management of material topics",
+    "standard": "GRI 3: Material Topics 2021"
+  },
+  {
+    "code": "418-1",
+    "title": "Substantiated complaints concerning breaches of customer privacy and losses of customer data",
+    "standard": "GRI 418: Customer Privacy 2016"
+  }
+]

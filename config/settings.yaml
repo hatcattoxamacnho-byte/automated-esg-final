@@ -1,0 +1,18 @@
+paths:
+  pdf: "2022csrReport_EN.pdf"
+  template: "gri-content-index-template-2021-download.xlsx"
+  output_dir: "data/output"
+  disclosures: "config/gri_disclosures_full.json"
+  knowledge: "config/esg_knowledge.json"
+  gri_standards_dir: "Full set of GRI Standards - English"
+  gri_standards_kb: "config/gri_standards_kb.json"
+
+pipeline:
+  sheet_name: "1. Content index in accordance"
+  min_score: 0.10
+  max_pages_per_disclosure: 3
+  max_disclosures: null
+
+organization:
+  name: "Cathay Financial Holdings"
+  reporting_period: "1 January 2022 – 31 December 2022"

@@ -1,0 +1,88 @@
+{
+  "concept_aliases": {
+    "renewable_energy": ["RE100", "renewable energy", "clean energy", "solar", "wind power", "green electricity"],
+    "climate_commitment": ["net zero", "carbon neutral", "climate action", "TCFD", "Paris Agreement", "decarbonization"],
+    "emissions": ["GHG", "greenhouse gas", "Scope 1", "Scope 2", "Scope 3", "carbon emissions", "CO2"],
+    "energy_consumption": ["energy consumption", "energy use", "MWh", "GJ", "electricity consumption"],
+    "governance": ["board of directors", "governance structure", "oversight", "audit committee", "sustainability committee"],
+    "employment": ["employee", "workforce", "diversity", "inclusion", "labor practices", "human resources"],
+    "water": ["water withdrawal", "water consumption", "wastewater"],
+    "waste": ["waste generation", "recycling", "circular economy"],
+    "community": ["community investment", "philanthropy", "social impact", "charitable"],
+    "supply_chain": ["supplier", "procurement", "value chain", "due diligence"]
+  },
+  "disclosure_hints": {
+    "302-1": {
+      "concepts": ["energy_consumption"],
+      "extra_keywords": ["energy consumption within the organization", "fuel", "non-renewable"]
+    },
+    "302-3": {
+      "concepts": ["energy_consumption", "renewable_energy"],
+      "extra_keywords": ["energy intensity", "ratio"]
+    },
+    "302-4": {
+      "concepts": ["energy_consumption", "renewable_energy"],
+      "extra_keywords": ["reduction of energy consumption"]
+    },
+    "305-1": {
+      "concepts": ["emissions"],
+      "extra_keywords": ["direct GHG", "Scope 1"]
+    },
+    "305-2": {
+      "concepts": ["emissions"],
+      "extra_keywords": ["indirect GHG", "Scope 2", "purchased electricity"]
+    },
+    "305-3": {
+      "concepts": ["emissions"],
+      "extra_keywords": ["Scope 3", "other indirect"]
+    },
+    "305-4": {
+      "concepts": ["emissions"],
+      "extra_keywords": ["GHG emissions intensity"]
+    },
+    "305-5": {
+      "concepts": ["emissions", "climate_commitment"],
+      "extra_keywords": ["reduction of GHG", "emissions reduction"]
+    },
+    "305-7": {
+      "concepts": ["emissions"],
+      "extra_keywords": ["NOx", "SOx", "air emissions"]
+    },
+    "2-9": {
+      "concepts": ["governance"],
+      "extra_keywords": ["governance structure", "composition of the highest governance body"]
+    },
+    "2-22": {
+      "concepts": ["climate_commitment"],
+      "extra_keywords": ["sustainable development strategy", "CEO statement", "chairman statement"]
+    },
+    "401-1": {
+      "concepts": ["employment"],
+      "extra_keywords": ["new employee hires", "turnover", "retention"]
+    },
+    "401-2": {
+      "concepts": ["employment"],
+      "extra_keywords": ["benefits", "parental leave", "retirement"]
+    },
+    "403-9": {
+      "concepts": ["employment"],
+      "extra_keywords": ["work-related injury", "fatality", "LTIFR", "occupational health"]
+    },
+    "303-3": {
+      "concepts": ["water"],
+      "extra_keywords": ["water withdrawal"]
+    },
+    "306-3": {
+      "concepts": ["waste"],
+      "extra_keywords": ["waste generated"]
+    },
+    "413-1": {
+      "concepts": ["community"],
+      "extra_keywords": ["local community engagement", "impact assessments"]
+    },
+    "414-1": {
+      "concepts": ["supply_chain"],
+      "extra_keywords": ["new suppliers", "screened using social criteria"]
+    }
+  }
+}
