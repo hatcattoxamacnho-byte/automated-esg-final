@@ -1,0 +1,488 @@
+[
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "GRI Standards",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": []
+      },
+      {
+        "GRI Standards": "GRI 2: General Disclosures 2021",
+        "items": [
+          {
+            "Main Issues": "2-1 Organizational Boundaries",
+            "Corresponding Section": "Reporting Principles",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-2 Entities Included in the Consolidated Report",
+            "Corresponding Section": "Reporting Principles",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-3 Reporting Period",
+            "Corresponding Section": "Reporting Period",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-4 Restatements of Information",
+            "Corresponding Section": "Reporting Principles",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 401: Employment 2016",
+        "items": [
+          {
+            "Main Issues": "401-1 New employee hires and employee turnover",
+            "Corresponding Section": "Table 15 Employee Turnover Statistics",
+            "Page": "161"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "Human Resources",
+    "standards": [
+      {
+        "GRI Standards": "GRI 2-7: Management of impacts",
+        "items": [
+          {
+            "Main Issues": "2-7 Explanation of the material topic and its boundaries",
+            "Corresponding Section": "Human Resources Factors Data",
+            "Page": "9"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 2-8: Employee representation",
+        "items": [
+          {
+            "Main Issues": "2-8 Explanation of the material topic and its boundaries",
+            "Corresponding Section": "Human Resources Factors Data",
+            "Page": "9"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 401-1: New hires",
+        "items": [
+          {
+            "Main Issues": "401-1 New hires",
+            "Corresponding Section": "Table 14 New Employee Statistics",
+            "Page": "10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "General Disclosures",
+    "standards": [
+      {
+        "GRI Standards": "GRI 2: General Disclosures 2021",
+        "items": [
+          {
+            "Main Issues": "2-1 Organizational details",
+            "Corresponding Section": "0.1 About Cathay FHC - Overview of Operations",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-2 Entities included in the organization's sustainability reporting",
+            "Corresponding Section": "7.1 About this Report",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-3 Reporting period, frequency and contact point",
+            "Corresponding Section": "7.1 About this Report",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-4 Restatements of information",
+            "Corresponding Section": "7.1 About this Report",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-5 External assurance",
+            "Corresponding Section": "7.10 Summary of Subject Matter Assured\n7.11 External Assurance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-6 Activities, value chain and other business relationships",
+            "Corresponding Section": "0.1 About Cathay FHC - Overview of Operations",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-7 Employees",
+            "Corresponding Section": "7.2 ESG Performance Data\nTable 12 Number of Full-Time Employees",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-8 Workers who are not employees",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-9 Governance structure and composition",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-10 Nomination and selection of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-11 Chair of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-12 Role of the highest governance body in overseeing the management of impacts",
+            "Corresponding Section": "1.1 Sustainable Governance & Management\n1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-13 Delegation of responsibility for managing impacts",
+            "Corresponding Section": "1.1 Sustainable Governance & Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-14 Role of the highest governance body in sustainability reporting",
+            "Corresponding Section": "1.1 Sustainable Governance & Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-15 Conflicts of interest",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-16 Communication of critical concerns",
+            "Corresponding Section": "1.1 Sustainable Governance & Management\n1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-17 Collective knowledge of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-18 Evaluation of the performance of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-19 Remuneration policies",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-20 Process to determine remuneration",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-21 Annual total compensation ratio",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-22 Statement on sustainable development strategy",
+            "Corresponding Section": "Message from the Chairman",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-23 Policy commitments",
+            "Corresponding Section": "6.3 Ethics and Compliance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-24 Embedding policy commitments",
+            "Corresponding Section": "6.3 Ethics and Compliance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-25 Processes to remediate negative impacts",
+            "Corresponding Section": "6.2 Risk Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-26 Mechanisms for seeking advice and raising concerns",
+            "Corresponding Section": "6.2 Risk Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-27 Compliance with laws and regulations",
+            "Corresponding Section": "6.3 Ethics and Compliance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-28 Membership associations",
+            "Corresponding Section": "6.3 Ethics and Compliance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-29 Approach to stakeholder engagement",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-30 Collective bargaining agreements",
+            "Corresponding Section": "N/A, No Unions",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "Economic Performance",
+    "standards": [
+      {
+        "GRI Standards": "GRI 201: Economic Performance 2016",
+        "items": [
+          {
+            "Main Issues": "201-1 Direct economic value generated and distributed",
+            "Corresponding Section": "0.1 About Cathay FHC - Overview of Operations",
+            "Page": ""
+          },
+          {
+            "Main Issues": "201-2 Financial implications and other risks and opportunities due to climate change",
+            "Corresponding Section": "CH2 Climate\nCH5 Sustainable Finance and Its Impact\n6.2 Risk Management",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "Employment",
+    "standards": [
+      {
+        "GRI Standards": "GRI 401: Employment 2016",
+        "items": [
+          {
+            "Main Issues": "401-1 New employee hires and employee turnover",
+            "Corresponding Section": "7.2 ESG Performance Data\nTable 14 New Employee Statistics\nTable 15 Employee Turnover Statistics",
+            "Page": ""
+          },
+          {
+            "Main Issues": "401-2 Benefits provided to full-time employees that are not provided to temporary or part-time employees",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": ""
+          },
+          {
+            "Main Issues": "401-3 Parental leave",
+            "Corresponding Section": "7.2 ESG Performance Data\nTable 20 Parental Leave Statistics\nTable 21 Family Care/Maternity/Paternity Leave Statistics",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "Occupational Health and Safety",
+    "standards": [
+      {
+        "GRI Standards": "GRI 403: Occupational Health and Safety 2018",
+        "items": [
+          {
+            "Main Issues": "403-1 Occupational health and safety management system",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-2 Hazard identification, risk assessment, and incident investigation",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-3 Occupational health services",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-4 Worker participation, consultation, and communication on occupational health and safety",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-5 Worker training on occupational health and safety",
+            "Corresponding Section": "3.1 Health Promotion",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-6 Promotion of worker health",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-7 Prevention and mitigation of occupational health and safety impacts directly linked by business relationships",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-9 Work-related injuries",
+            "Corresponding Section": "",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "Training and Education",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topics",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "Material Topics",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-1 Process to determine material topics",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "3-2 List of material topics",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "3-3 Management of material topics",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "Diversity and Equal Opportunity",
+    "standards": [
+      {
+        "GRI Standards": "GRI 404: Training and Education 2016",
+        "items": [
+          {
+            "Main Issues": "404-1 Average hours of training per year per employee",
+            "Corresponding Section": "7.2 ESG Performance Data\nTable 19 Employee Training",
+            "Page": ""
+          },
+          {
+            "Main Issues": "404-2 Programs for upgrading employee skills and transition assistance programs",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": ""
+          },
+          {
+            "Main Issues": "404-3 Percentage of employees receiving regular performance and career development reviews",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 405: Diversity and Equal Opportunity 2016",
+        "items": [
+          {
+            "Main Issues": "405-1 Diversity of governance bodies and employees",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": ""
+          },
+          {
+            "Main Issues": "405-2Ratio of basic salary and remuneration of women to men",
+            "Corresponding Section": "7.2 ESG Performance Data\nTable 17 Compensation Comparison by Gender",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "Customer Health and Safety",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topics",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 416: Customer Health and Safety 2016",
+        "items": [
+          {
+            "Main Issues": "416-2 Incidents of non-compliance concerning the health and safety impacts of products and services",
+            "Corresponding Section": "3.1 Health Promotion\n6.3 Ethics and Compliance",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2022",
+    "source_pdf": "2022_Appendex.pdf",
+    "category": "Customer Privacy",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topics",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 418: Customer Privacy 2016",
+        "items": [
+          {
+            "Main Issues": "418-1 Substantiated complaints concerning breaches of customer privacy and losses of customer data",
+            "Corresponding Section": "6.3 Ethics and Compliance",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  }
+]

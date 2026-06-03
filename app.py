@@ -24,6 +24,7 @@ from src.excel_writer import fill_template, write_mapping_report
 from src.pdf_extractor import extract_pages
 from src.mapper import map_all
 from src.pipeline import ensure_gri_standards_kb, load_disclosures, load_settings
+from src.section_eval_service import detect_year, evaluate_report, predict_report
 
 st.set_page_config(
     page_title="ESG GRI Automation",
@@ -261,15 +262,34 @@ if st.session_state.page == "upload":
             with st.expander("Advanced options", expanded=True):
                 mode = st.radio(
                     "Mapping mode",
-                    ["GRI KB + Keywords", "LLM + GRI KB (needs API key)"],
+                    ["GRI KB + Keywords", "LLM + GRI KB (needs API key)",
+                     "Section locator"],
                     horizontal=True,
                 )
-                scope = st.radio(
-                    "Scope",
-                    ["Demo (32 key disclosures)", "Full (169 disclosures)"],
-                    horizontal=True,
-                )
-                rebuild_kb = st.checkbox("Rebuild GRI Standards knowledge base", value=False)
+                if mode.startswith("Section"):
+                    # Scope / KB-rebuild don't apply to the section locator.
+                    st.caption("Section locator covers the full GRI catalogue and uses the "
+                               "existing knowledge base — Scope and KB-rebuild don't apply.")
+                    scope = "Full (169 disclosures)"
+                    rebuild_kb = False
+                else:
+                    scope = st.radio(
+                        "Scope",
+                        ["Demo (32 key disclosures)", "Full (169 disclosures)"],
+                        horizontal=True,
+                    )
+                    rebuild_kb = st.checkbox("Rebuild GRI Standards knowledge base", value=False)
+
+            def _launch(params: dict, name: str):
+                st.session_state.pipeline_params = params
+                st.session_state.pdf_name = name
+                st.session_state.submitting = True
+                st.rerun()
+
+            def _method_of(m: str) -> str:
+                if m.startswith("Section"):
+                    return "section"
+                return "llm" if m.startswith("LLM") else "keyword"
 
             if st.button("Process report →", type="primary",
                          disabled=(pdf_name is None), use_container_width=True):
@@ -286,15 +306,31 @@ if st.session_state.page == "upload":
                     demo_path = ROOT / "config" / "demo_disclosures.json"
                     demo_codes = json.loads(demo_path.read_text(encoding="utf-8"))
 
-                st.session_state.pipeline_params = {
+                _launch({
+                    "method": _method_of(mode),
                     "pdf_path": pdf_path_str,
                     "use_llm": mode.startswith("LLM"),
                     "demo_codes": demo_codes,
                     "rebuild_kb": rebuild_kb,
-                }
-                st.session_state.pdf_name = pdf_name
-                st.session_state.submitting = True
-                st.rerun()
+                }, pdf_name)
+
+            # Sample reports that ship with a ground-truth file (2022-2024):
+            # the section locator runs and its F1 is computed instantly.
+            st.markdown('<hr class="divider">', unsafe_allow_html=True)
+            st.markdown(
+                "<div style='font-size:0.85rem;color:#555;font-weight:600;margin-bottom:.5rem;'>"
+                "🎯 Section locator — try a sample report (has ground truth, so F1 is shown)</div>",
+                unsafe_allow_html=True,
+            )
+            sc = st.columns(3)
+            for col, yr in zip(sc, ["2022", "2023", "2024"]):
+                if col.button(f"{yr} Cathay report", key=f"sample_{yr}",
+                              use_container_width=True):
+                    _launch({
+                        "method": "section", "is_sample": True,
+                        "pdf_path": str(ROOT / "data" / "reports" / f"{yr}_Cathay_ESG_Report.pdf"),
+                        "use_llm": False, "demo_codes": None, "rebuild_kb": False,
+                    }, f"{yr}_Cathay_ESG_Report.pdf")
 
 # ══════════════════════════════════════════════════════════════════════════════
 # PAGE 2 — PROCESSING
@@ -320,6 +356,7 @@ elif st.session_state.page == "processing":
             use_llm    = params["use_llm"]
             demo_codes = params["demo_codes"]
             rebuild_kb = params["rebuild_kb"]
+            method     = params.get("method", "keyword")
 
             settings     = load_settings(ROOT)
             paths        = settings["paths"]
@@ -332,7 +369,7 @@ elif st.session_state.page == "processing":
             template_path    = ROOT / paths["template"]
             kb_path          = ROOT / paths["gri_standards_kb"]
 
-            if rebuild_kb and kb_path.is_file():
+            if rebuild_kb and method != "section" and kb_path.is_file():
                 kb_path.unlink()
 
             timestamp   = datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -350,49 +387,76 @@ elif st.session_state.page == "processing":
                     pages = extract_pages(pdf_path)
                     s.update(label=f"PDF extracted — {len(pages)} pages", state="complete")
 
-                with st.status("Loading GRI Standards knowledge base…", expanded=True) as s:
-                    gri_kb = ensure_gri_standards_kb(ROOT, settings)
-                    s.update(label=f"GRI Standards KB — {len(gri_kb)} entries loaded", state="complete")
-
-                with st.status("Mapping disclosures to report content…", expanded=True) as s:
-                    all_disclosures = load_disclosures(disclosures_path)
-                    if demo_codes:
-                        code_set    = set(demo_codes)
-                        disclosures = [d for d in all_disclosures if d["code"] in code_set]
+                if method == "section":
+                    # ── NEW non-LLM method: section locator ──
+                    if params.get("is_sample"):
+                        # Sample report: ground truth exists → compute F1.
+                        year = detect_year(st.session_state.pdf_name)
+                        with st.status("Locating GRI disclosures to sections (BM25) + F1…",
+                                       expanded=True) as s:
+                            ev = evaluate_report(pages, year, ROOT)
+                            s.update(label=f"Section F1 = {ev['section']['f1']:.3f} "
+                                           f"(vs {year} ground truth)", state="complete")
+                        stats = {"mode": "section", "pages_in_pdf": len(pages),
+                                 "year": year, "section_eval": ev}
                     else:
-                        disclosures = all_disclosures
+                        # Custom upload: no ground truth → predictions only, no F1.
+                        with st.status("Building section map + locating GRI disclosures…",
+                                       expanded=True) as s:
+                            res = predict_report(pdf_path, pages, ROOT)
+                            s.update(label=f"Located {res['n_disclosures']} disclosures "
+                                           f"across {res['n_sections']} sections",
+                                     state="complete")
+                        stats = {"mode": "section", "pages_in_pdf": len(pages),
+                                 "section_eval": None, "predictions": res["predictions"],
+                                 "n_sections": res["n_sections"]}
 
-                    with knowledge_path.open(encoding="utf-8") as f:
-                        knowledge = json.load(f)
+                else:
+                    # ── EXISTING method (unchanged): GRI KB / LLM keyword mapping ──
+                    with st.status("Loading GRI Standards knowledge base…", expanded=True) as s:
+                        gri_kb = ensure_gri_standards_kb(ROOT, settings)
+                        s.update(label=f"GRI Standards KB — {len(gri_kb)} entries loaded", state="complete")
 
-                    limit = pipeline_cfg.get("max_disclosures")
-                    mappings = map_all(
-                        disclosures, pages, knowledge, gri_kb,
-                        use_llm=use_llm,
-                        min_score=pipeline_cfg.get("min_score", 0.12),
-                        max_pages=pipeline_cfg.get("max_pages_per_disclosure", 3),
-                        limit=limit if not demo_codes else None,
-                    )
-                    found = sum(1 for m in mappings if m.found)
-                    s.update(
-                        label=f"Mapped {len(mappings)} disclosures — {found} with evidence",
-                        state="complete",
-                    )
+                    with st.status("Mapping disclosures to report content…", expanded=True) as s:
+                        all_disclosures = load_disclosures(disclosures_path)
+                        if demo_codes:
+                            code_set    = set(demo_codes)
+                            disclosures = [d for d in all_disclosures if d["code"] in code_set]
+                        else:
+                            disclosures = all_disclosures
 
-                with st.status("Generating Excel output…", expanded=True) as s:
-                    write_mapping_report(mappings, output_csv)
-                    stats = fill_template(
-                        template_path, output_xlsx, mappings,
-                        sheet_name=pipeline_cfg["sheet_name"],
-                        org_name=org["name"],
-                        reporting_period=org["reporting_period"],
-                    )
-                    stats["mapping_report"]     = str(output_csv)
-                    stats["pages_in_pdf"]       = len(pages)
-                    stats["gri_kb_disclosures"] = len(gri_kb)
-                    stats["found"]              = found
-                    stats["not_found"]          = sum(1 for m in mappings if not m.found)
-                    s.update(label="Excel file ready", state="complete")
+                        with knowledge_path.open(encoding="utf-8") as f:
+                            knowledge = json.load(f)
+
+                        limit = pipeline_cfg.get("max_disclosures")
+                        mappings = map_all(
+                            disclosures, pages, knowledge, gri_kb,
+                            use_llm=use_llm,
+                            min_score=pipeline_cfg.get("min_score", 0.12),
+                            max_pages=pipeline_cfg.get("max_pages_per_disclosure", 3),
+                            limit=limit if not demo_codes else None,
+                        )
+                        found = sum(1 for m in mappings if m.found)
+                        s.update(
+                            label=f"Mapped {len(mappings)} disclosures — {found} with evidence",
+                            state="complete",
+                        )
+
+                    with st.status("Generating Excel output…", expanded=True) as s:
+                        write_mapping_report(mappings, output_csv)
+                        stats = fill_template(
+                            template_path, output_xlsx, mappings,
+                            sheet_name=pipeline_cfg["sheet_name"],
+                            org_name=org["name"],
+                            reporting_period=org["reporting_period"],
+                        )
+                        stats["mode"]               = "keyword"
+                        stats["mapping_report"]     = str(output_csv)
+                        stats["pages_in_pdf"]       = len(pages)
+                        stats["gri_kb_disclosures"] = len(gri_kb)
+                        stats["found"]              = found
+                        stats["not_found"]          = sum(1 for m in mappings if not m.found)
+                        s.update(label="Excel file ready", state="complete")
 
             except Exception as exc:
                 st.exception(exc)
@@ -412,6 +476,124 @@ elif st.session_state.page == "results":
     with _slot.container():
         stats    = st.session_state.stats
         pdf_name = st.session_state.pdf_name
+
+        # ── NEW method results: section F1 vs ground truth ──────────────────────
+        if stats.get("mode") == "section":
+            ev = stats.get("section_eval")
+            step_indicator(3)
+            st.markdown('<div class="hero-title">Done! 🎯</div>', unsafe_allow_html=True)
+            st.markdown(
+                f"<div class='hero-sub'>Non-LLM section locator — <strong>{pdf_name}</strong></div>",
+                unsafe_allow_html=True,
+            )
+
+            if not ev:
+                # Custom upload (no ground truth): show predictions only, no F1.
+                preds = stats.get("predictions") or []
+                c1, c2 = st.columns(2)
+                c1.markdown(f'<div class="metric-card"><div class="num">{stats.get("pages_in_pdf","—")}</div>'
+                            f'<div class="lbl">PDF pages</div></div>', unsafe_allow_html=True)
+                located = sum(1 for p in preds if p["sections"])
+                c2.markdown(f'<div class="metric-card"><div class="num">{located}/{len(preds)}</div>'
+                            f'<div class="lbl">Disclosures located</div></div>', unsafe_allow_html=True)
+
+                st.markdown('<hr class="divider">', unsafe_allow_html=True)
+                st.markdown("#### Predicted GRI → section locations")
+                st.caption("No ground truth for this report, so no F1 — predictions only.")
+                rows = ""
+                for p in preds:
+                    secs = ", ".join(p["sections"]) or "—"
+                    pgs  = ", ".join(str(x) for x in p["pages"]) or "—"
+                    rows += (f'<tr style="border-bottom:1px solid #edf0f7;">'
+                             f'<td style="padding:7px 10px;font-weight:700;color:#4f46e5;white-space:nowrap;">{p["code"]}</td>'
+                             f'<td style="padding:7px 10px;font-size:0.82rem;">{p.get("title","")}</td>'
+                             f'<td style="padding:7px 10px;font-size:0.82rem;color:#555;">{secs}</td>'
+                             f'<td style="padding:7px 10px;font-size:0.82rem;color:#555;white-space:nowrap;">{pgs}</td></tr>')
+                st.markdown(
+                    f'<div style="border-radius:14px;border:1px solid #e8ecf4;overflow:hidden;">'
+                    f'<div style="overflow-y:auto;max-height:calc(100vh - 320px);">'
+                    f'<table style="width:100%;border-collapse:collapse;">'
+                    f'<thead><tr style="background:#eef2ff;position:sticky;top:0;">'
+                    f'<th style="padding:9px 10px;text-align:left;color:#4f46e5;font-size:0.72rem;text-transform:uppercase;">Code</th>'
+                    f'<th style="padding:9px 10px;text-align:left;color:#4f46e5;font-size:0.72rem;text-transform:uppercase;">Disclosure</th>'
+                    f'<th style="padding:9px 10px;text-align:left;color:#4f46e5;font-size:0.72rem;text-transform:uppercase;">Predicted section(s)</th>'
+                    f'<th style="padding:9px 10px;text-align:left;color:#4f46e5;font-size:0.72rem;text-transform:uppercase;">Page(s)</th>'
+                    f'</tr></thead><tbody>{rows}</tbody></table></div></div>',
+                    unsafe_allow_html=True,
+                )
+                st.markdown('<hr class="divider">', unsafe_allow_html=True)
+                st.download_button(
+                    "⬇ Predictions (JSON)",
+                    data=json.dumps(preds, ensure_ascii=False, indent=2),
+                    file_name="section_predictions.json",
+                    mime="application/json", use_container_width=True,
+                )
+                if st.button("↩  Process another report", type="secondary", use_container_width=True):
+                    st.session_state.page = "upload"
+                    st.session_state.stats = None
+                    st.session_state.pdf_name = None
+                    st.session_state.pipeline_params = None
+                    st.rerun()
+                st.stop()
+
+            sec, pg = ev["section"], ev["page"]
+            cards = st.columns(4)
+            for col, (num, lbl) in zip(cards, [
+                (f"{sec['f1']:.2f}", "Section F1"), (f"{sec['precision']:.2f}", "Precision"),
+                (f"{sec['recall']:.2f}", "Recall"), (f"{pg['f1']:.2f}", "Page F1 (±1)"),
+            ]):
+                col.markdown(f'<div class="metric-card"><div class="num">{num}</div>'
+                             f'<div class="lbl">{lbl}</div></div>', unsafe_allow_html=True)
+            cards2 = st.columns(3)
+            for col, (num, lbl) in zip(cards2, [
+                (stats.get("pages_in_pdf", "—"), "PDF pages"),
+                (ev["n_disclosures"], "Disclosures scored"),
+                (ev.get("n_sections", "—"), "Candidate sections"),
+            ]):
+                col.markdown(f'<div class="metric-card"><div class="num">{num}</div>'
+                             f'<div class="lbl">{lbl}</div></div>', unsafe_allow_html=True)
+
+            st.markdown('<hr class="divider">', unsafe_allow_html=True)
+            st.markdown("#### Predicted vs ground-truth sections")
+            rows = ""
+            for d in ev["details"]:
+                hit = "✓" if d["hit"] else "✗"
+                hc  = "#10b981" if d["hit"] else "#ef4444"
+                gtv = ", ".join(d["gt_sections"]) or "—"
+                pdv = ", ".join(d["pred_sections"]) or "—"
+                rows += (f'<tr style="border-bottom:1px solid #edf0f7;">'
+                         f'<td style="padding:7px 10px;font-weight:700;color:#4f46e5;white-space:nowrap;">{d["code"]}</td>'
+                         f'<td style="padding:7px 10px;font-size:0.82rem;">{pdv}</td>'
+                         f'<td style="padding:7px 10px;font-size:0.82rem;color:#555;">{gtv}</td>'
+                         f'<td style="padding:7px 10px;text-align:center;color:{hc};font-weight:800;">{hit}</td></tr>')
+            st.markdown(
+                f'<div style="border-radius:14px;border:1px solid #e8ecf4;overflow:hidden;">'
+                f'<div style="overflow-y:auto;max-height:calc(100vh - 380px);">'
+                f'<table style="width:100%;border-collapse:collapse;">'
+                f'<thead><tr style="background:#eef2ff;position:sticky;top:0;">'
+                f'<th style="padding:9px 10px;text-align:left;color:#4f46e5;font-size:0.72rem;text-transform:uppercase;">Code</th>'
+                f'<th style="padding:9px 10px;text-align:left;color:#4f46e5;font-size:0.72rem;text-transform:uppercase;">Predicted section(s)</th>'
+                f'<th style="padding:9px 10px;text-align:left;color:#4f46e5;font-size:0.72rem;text-transform:uppercase;">Ground-truth section(s)</th>'
+                f'<th style="padding:9px 10px;color:#4f46e5;font-size:0.72rem;text-transform:uppercase;">Hit</th>'
+                f'</tr></thead><tbody>{rows}</tbody></table></div></div>',
+                unsafe_allow_html=True,
+            )
+
+            st.markdown('<hr class="divider">', unsafe_allow_html=True)
+            st.download_button(
+                "⬇ Evaluation detail (JSON)",
+                data=json.dumps(ev, ensure_ascii=False, indent=2),
+                file_name=f"section_eval_{stats.get('year', 'report')}.json",
+                mime="application/json", use_container_width=True,
+            )
+            if st.button("↩  Process another report", type="secondary", use_container_width=True):
+                st.session_state.page = "upload"
+                st.session_state.stats = None
+                st.session_state.pdf_name = None
+                st.session_state.pipeline_params = None
+                st.rerun()
+            st.stop()
+
         out_xlsx = Path(stats["output"])
         out_csv  = Path(stats["mapping_report"])
 
@@ -443,6 +625,36 @@ elif st.session_state.page == "results":
                 <div class="metric-card">
                   <div class="num">{num}</div>
                   <div class="lbl">{lbl}</div>
+                </div>""", unsafe_allow_html=True)
+
+            ev = stats.get("section_eval")
+            if ev:
+                sec, pg = ev["section"], ev["page"]
+                st.markdown(f"""
+                <div style="background:#0f2a4a; border-radius:14px; padding:1.1rem 1.2rem;
+                            margin-top:1.2rem; color:#fff;">
+                  <div style="font-size:0.74rem; letter-spacing:.06em; text-transform:uppercase;
+                              color:#93c5fd; font-weight:700; margin-bottom:.5rem;">
+                    Non-LLM accuracy vs {ev['year']} ground truth
+                  </div>
+                  <div style="display:flex; gap:1rem; text-align:center;">
+                    <div style="flex:1;">
+                      <div style="font-size:2rem; font-weight:800;">{sec['f1']:.2f}</div>
+                      <div style="font-size:0.72rem; opacity:.8;">Section F1</div>
+                    </div>
+                    <div style="flex:1;">
+                      <div style="font-size:1.3rem; font-weight:700;">{sec['precision']:.2f}</div>
+                      <div style="font-size:0.72rem; opacity:.8;">Precision</div>
+                    </div>
+                    <div style="flex:1;">
+                      <div style="font-size:1.3rem; font-weight:700;">{sec['recall']:.2f}</div>
+                      <div style="font-size:0.72rem; opacity:.8;">Recall</div>
+                    </div>
+                    <div style="flex:1;">
+                      <div style="font-size:1.3rem; font-weight:700;">{pg['f1']:.2f}</div>
+                      <div style="font-size:0.72rem; opacity:.8;">Page F1 (±1)</div>
+                    </div>
+                  </div>
                 </div>""", unsafe_allow_html=True)
 
             st.markdown('<hr class="divider">', unsafe_allow_html=True)

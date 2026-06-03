@@ -82,6 +82,7 @@ Final Projec/
 
 | Doc | Content |
 |-----|---------|
+| [docs/SECTION_LOCATOR.md](docs/SECTION_LOCATOR.md) | **Non-LLM section locator + F1 evaluation** (2nd method, BM25 + local embedding) |
 | [docs/PROPOSAL.md](docs/PROPOSAL.md) | Full project proposal |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Technical design |
 | [docs/GRI_TEMPLATE_ANALYSIS.md](docs/GRI_TEMPLATE_ANALYSIS.md) | Excel columns & mapping |

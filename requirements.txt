@@ -4,5 +4,13 @@ python-dotenv>=1.0.0
 PyYAML>=6.0.0
 streamlit>=1.28.0
 
+# Section locator (non-LLM) pipeline
+pdfplumber>=0.11.0
+pymupdf>=1.24.0
+rank-bm25>=0.2.2
+numpy>=1.26
+sentence-transformers>=2.6.0   # pulls torch; for GPU, install the CUDA build of torch separately:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+
 # Optional: LLM mapping
 # openai>=1.0.0

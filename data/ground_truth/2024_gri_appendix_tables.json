@@ -1,0 +1,897 @@
+[
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "General Standard Disclosures",
+    "standards": [
+      {
+        "GRI Standards": "GRI 2: General Disclosures 2021",
+        "items": [
+          {
+            "Main Issues": "2-1 Organizational boundaries",
+            "Corresponding Section": "Human capital data cover Cathay Financial Holdings and its major subsidiaries (Cathay Life Insurance, Cathay United Bank, Cathay Century Insurance, Cathay Securities (including Cathay Futures), Cathay SITE, and Cathay Venture), including expatriates assigned to overseas branches and offices, as well as locally hired staff at those overseas locations. Any deviation from this scope is explained in the respective footnotes.",
+            "Page": "203"
+          },
+          {
+            "Main Issues": "2-7 Employment",
+            "Corresponding Section": "Table 10 Full-Time Employee Data",
+            "Page": "203"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "Management Approach",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "GRI Standards",
+    "standards": [
+      {
+        "GRI Standards": "GRI 2: General Disclosures 2021",
+        "items": [
+          {
+            "Main Issues": "2-1 Organizational details",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-2 Entities included in the organization's consolidated financial statements",
+            "Corresponding Section": "Table 30 Information Security Implementation Results",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-3 Reporting period",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-4 Restatements of information",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-5 Previous restatements",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-6 Common across reporting organizations",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-7 Reporting in accordance with the GRI Standards or the GRI Standards for the mining industry",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-8 GRI content index",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-9 External assurance",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-10 Mandatory notice and statement of GRI compliance",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-11 Entities included in the organization's consolidated financial statements",
+            "Corresponding Section": "Table 30 Information Security Implementation Results",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-12 Reporting period",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-13 Restatements of information",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-14 Previous restatements",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-15 Common across reporting organizations",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-16 Reporting in accordance with the GRI Standards or the GRI Standards for the mining industry",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-17 GRI content index",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-18 External assurance",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          },
+          {
+            "Main Issues": "2-19 Mandatory notice and statement of GRI compliance",
+            "Corresponding Section": "About Cathay FHC",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 201: Economic Performance 2016",
+        "items": [
+          {
+            "Main Issues": "201-1 Direct economic value generated and distributed",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 202: Indirect Economic Impacts 2016",
+        "items": [
+          {
+            "Main Issues": "202-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 203: Indirect Economic Impacts 2016",
+        "items": [
+          {
+            "Main Issues": "203-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 204: Procurement Practices 2016",
+        "items": [
+          {
+            "Main Issues": "204-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 205: Anti-corruption 2016",
+        "items": [
+          {
+            "Main Issues": "205-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 206: Anti-competitive Behavior 2016",
+        "items": [
+          {
+            "Main Issues": "206-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 207: Tax 2019",
+        "items": [
+          {
+            "Main Issues": "207-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 301: Materials 2016",
+        "items": [
+          {
+            "Main Issues": "301-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 302: Energy 2016",
+        "items": [
+          {
+            "Main Issues": "302-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 303: Water and Effluents 2018",
+        "items": [
+          {
+            "Main Issues": "303-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 304: Biodiversity 2016",
+        "items": [
+          {
+            "Main Issues": "304-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 305: Emissions 2016",
+        "items": [
+          {
+            "Main Issues": "305-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 306: Effluents and Waste 2016",
+        "items": [
+          {
+            "Main Issues": "306-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 307: Environmental Compliance 2016",
+        "items": [
+          {
+            "Main Issues": "307-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 308: Supplier Environmental Assessment 2016",
+        "items": [
+          {
+            "Main Issues": "308-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 311: Plastics 2021",
+        "items": [
+          {
+            "Main Issues": "311-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 401: Employment 2016",
+        "items": [
+          {
+            "Main Issues": "401-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 402: Obligatory social dialogue 2016",
+        "items": [
+          {
+            "Main Issues": "402-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 403: Occupational health and safety 2018",
+        "items": [
+          {
+            "Main Issues": "403-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 404: Training and education 2016",
+        "items": [
+          {
+            "Main Issues": "404-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 405: Diversity and equal opportunity 2016",
+        "items": [
+          {
+            "Main Issues": "405-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 406: Non-discrimination 2016",
+        "items": [
+          {
+            "Main Issues": "406-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 407: Freedom of association and collective bargaining 2016",
+        "items": [
+          {
+            "Main Issues": "407-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 408: Child labor 2016",
+        "items": [
+          {
+            "Main Issues": "408-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 409: Forced or compulsory labor 2016",
+        "items": [
+          {
+            "Main Issues": "409-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 410: Security practices 2016",
+        "items": [
+          {
+            "Main Issues": "410-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 411: Rights of indigenous peoples 2016",
+        "items": [
+          {
+            "Main Issues": "411-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 412: Human rights assessment 2016",
+        "items": [
+          {
+            "Main Issues": "412-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 413: Sustainable communities 2016",
+        "items": [
+          {
+            "Main Issues": "413-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 414: Supplier social assessment 2016",
+        "items": [
+          {
+            "Main Issues": "414-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 415: Non-discrimination 2016",
+        "items": [
+          {
+            "Main Issues": "415-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 416: Customer health and safety 2016",
+        "items": [
+          {
+            "Main Issues": "416-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 417: Marketing and labeling 2016",
+        "items": [
+          {
+            "Main Issues": "417-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 418: Customer privacy 2016",
+        "items": [
+          {
+            "Main Issues": "418-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 419: Socioeconomic compliance 2016",
+        "items": [
+          {
+            "Main Issues": "419-1 Management approach",
+            "Corresponding Section": "Note: The reporting scope covers 100% of total operating revenue, weighted by each subsidiaries' share of consolidated revenue.",
+            "Page": "1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "General Disclosures",
+    "standards": [
+      {
+        "GRI Standards": "GRI 2: General Disclosures 2021",
+        "items": [
+          {
+            "Main Issues": "2-1 Organizational details",
+            "Corresponding Section": "About Cathay FHC - Overview of Operations",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-2 Entities included in the organization's sustainability reporting",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-3 Reporting period, frequency and contact point",
+            "Corresponding Section": "7.1 About this Report",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-4 Restatements of information",
+            "Corresponding Section": "7.1 About this Report",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-5 External assurance",
+            "Corresponding Section": "7.1 About this Report",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-6 Activities, value chain and other business relationships",
+            "Corresponding Section": "About Cathay FHC - Overview of Operations",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-7 Employees",
+            "Corresponding Section": "7.2 ESG Performance Data: Table 10 Full-Time Employee Data",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-8 Workers who are not employees",
+            "Corresponding Section": "7.2 ESG Performance Data: Table 10-3 Non-employee Workers",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-9 Governance structure and composition",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-10 Nomination and selection of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-11 Chair of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-12 Role of the highest governance body in overseeing the manage-ment of impacts",
+            "Corresponding Section": "1.1 Sustainable Governance and Management\n1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-13 Delegation of responsibility for managing impacts",
+            "Corresponding Section": "1.1 Sustainable Governance and Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-14 Role of the highest governance body in sustainability reporting",
+            "Corresponding Section": "1.1 Sustainable Governance and Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-15 Conflicts of interest",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-16 Communication of critical concerns",
+            "Corresponding Section": "1.1 Sustainable Governance and Management\n1.3 Stakeholder Engagement and Materiality Analysis\n6.2 Risk Management\n6.3 Ethical Corporate Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-17 Collective knowledge of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-18 Evaluation of the performance of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-19 Remuneration policies",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-20 Process to determine remuneration",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-21 Annual total compensation ratio",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-22 Statement on sustainable development strategy",
+            "Corresponding Section": "Message from the Chairman",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-23 Policy commitments",
+            "Corresponding Section": "6.3 Ethical Corporate Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-24 Embedding policy commitments",
+            "Corresponding Section": "6.3 Ethical Corporate Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-25 Processes to remediate negative impacts",
+            "Corresponding Section": "6.2 Risk Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-26 Mechanisms for seeking advice and raising concerns",
+            "Corresponding Section": "6.2 Risk Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-27 Compliance with laws and regulations",
+            "Corresponding Section": "6.3 Ethical Corporate Management\n4.1.3 Building an Inclusive Workplace-Cathay Inclusivity Town",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-28 Membership associations",
+            "Corresponding Section": "6.3 Ethical Corporate Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-29 Approach to stakeholder engagement",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-30 Collective bargaining agreements",
+            "Corresponding Section": "",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "Economic Performance",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 201: Economic Performance 2016",
+        "items": [
+          {
+            "Main Issues": "201-1 Direct economic value generated and distributed",
+            "Corresponding Section": "About Cathay FHC - Overview of Operations",
+            "Page": ""
+          },
+          {
+            "Main Issues": "201-2 Financial implications and other risks and opportunities due to climate change",
+            "Corresponding Section": "6.2 Risk Management",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "Emissions",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 305: Emissions 2016",
+        "items": [
+          {
+            "Main Issues": "305-1 Direct (Scope 1) GHG emissions",
+            "Corresponding Section": "7.2 ESG Performance Data Table 7 GHG Emissions",
+            "Page": ""
+          },
+          {
+            "Main Issues": "305-2 Energy indirect (Scope 2) GHG emissions",
+            "Corresponding Section": "7.2 ESG Performance Data Table 7 GHG Emissions",
+            "Page": ""
+          },
+          {
+            "Main Issues": "305-3 Other indirect (Scope 3) GHG emissions",
+            "Corresponding Section": "7.2 ESG Performance Data Table 2 Investment and Lending Portfolio Financed Emissions, Table 7 GHG Emissions",
+            "Page": ""
+          },
+          {
+            "Main Issues": "305-4 GHG emissions intensity",
+            "Corresponding Section": "7.2 ESG Performance Data Table 2 Investment and Lending Portfolio Financed Emissions, Table 7 GHG Emissions",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "Employment",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 401: Employment 2016",
+        "items": [
+          {
+            "Main Issues": "401-1 New employee hires and employee turnover",
+            "Corresponding Section": "Table 12 Gender/Age Distribution of New Employees Table 13 Employee Departure Distribution by Gender/Age",
+            "Page": ""
+          },
+          {
+            "Main Issues": "401-2 Benefits provided to full-time employees that are not provided to temporary or part-time employees",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": ""
+          },
+          {
+            "Main Issues": "401-3 Parental leave",
+            "Corresponding Section": "4.1 Workplace Empowerment 7.2 ESG Performance Data Table 18 Parental Leave Statistics & Table 19 Family Care/Maternity/Paternity Leave Statistics",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "Occupational Health and Safety",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 403: Occupational Health and Safety 2018",
+        "items": [
+          {
+            "Main Issues": "403-1 Occupational health and safety management system",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-2 Hazard identification, risk assessment, and incident investigation",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-3 Occupational health services",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-4 Worker participation, consultation, and communication on occupational health and safety",
+            "Corresponding Section": "3.1 Health Promotion",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-5 Worker training on occupational health and safety",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-6 Promotion of worker health",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-7 Prevention and mitigation of occupational health and safety impacts directly linked by business relationships",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-9 Work-related injuries",
+            "Corresponding Section": "",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "Training and Education",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 404: Training and Education 2016",
+        "items": [
+          {
+            "Main Issues": "404-1 Average hours of training per year per employee",
+            "Corresponding Section": "7.2 ESG Performance Data: Table 17-1 Employee Training",
+            "Page": ""
+          },
+          {
+            "Main Issues": "404-2 Programs for upgrading employee skills and transition assistance programs",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": ""
+          },
+          {
+            "Main Issues": "404-3 Percentage of employees receiving regular performance and career development reviews",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2024",
+    "source_pdf": "2024_Appendex.pdf",
+    "category": "Customer Health and Safety",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 416: Customer Health and Safety 2016",
+        "items": [
+          {
+            "Main Issues": "416-2 Incidents of non-compliance concerning the health and safety impacts of products and services",
+            "Corresponding Section": "6.3 Ethical Corporate Management",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,552 @@
+[
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "General Disclosures",
+    "standards": [
+      {
+        "GRI Standards": "GRI 102: General Disclosures 2016",
+        "items": [
+          {
+            "Main Issues": "102-1 Name of the organization",
+            "Corresponding Section": "About this Report",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-2 Activities, brands, products, and services",
+            "Corresponding Section": "Business Performance",
+            "Page": "24"
+          },
+          {
+            "Main Issues": "102-3 Location of headquarters",
+            "Corresponding Section": "About this Report",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-4 Location of operations",
+            "Corresponding Section": "Response to the GRI / Business Performance",
+            "Page": "15/24"
+          },
+          {
+            "Main Issues": "102-5 Ownership and legal form",
+            "Corresponding Section": "About this Report",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-6 Markets served",
+            "Corresponding Section": "Business Performance",
+            "Page": "24"
+          },
+          {
+            "Main Issues": "102-7 Scale of the organization",
+            "Corresponding Section": "About this Report/ Business Performance",
+            "Page": "00/24"
+          },
+          {
+            "Main Issues": "102-8 Information on employees and other workers",
+            "Corresponding Section": "Employee Composition and Diversity",
+            "Page": "48"
+          },
+          {
+            "Main Issues": "102-9 Supply chain",
+            "Corresponding Section": "Sustainable Procurement",
+            "Page": "65"
+          },
+          {
+            "Main Issues": "102-10 Significant changes to the organization and its supply chain",
+            "Corresponding Section": "N/A, there were no significant changes to the organization and its supply chain",
+            "Page": "32"
+          },
+          {
+            "Main Issues": "102-11 Precautionary principle or approach",
+            "Corresponding Section": "Strengthening Risk Management and Internal Control",
+            "Page": "28"
+          },
+          {
+            "Main Issues": "102-12 External initiatives",
+            "Corresponding Section": "Leader in Sustainable Finance",
+            "Page": "06"
+          },
+          {
+            "Main Issues": "102-13 Membership of associations",
+            "Corresponding Section": "Active Engagement to Guide Industrial Development",
+            "Page": "25"
+          },
+          {
+            "Main Issues": "102-14 Statement from senior decision-maker",
+            "Corresponding Section": "Message from the Chairman",
+            "Page": "02"
+          },
+          {
+            "Main Issues": "102-15 Key impacts, risks, and opportunities",
+            "Corresponding Section": "Strengthening Risk Management and Internal Control",
+            "Page": "28"
+          },
+          {
+            "Main Issues": "102-16 Values, principles, standards, and norms of behavior",
+            "Corresponding Section": "About this Report/ Cathay's Declaration of Sustainability Values/ Advancing Corporate Governance",
+            "Page": "00/12/26"
+          },
+          {
+            "Main Issues": "102-17 Mechanisms for advice and concerns about ethics",
+            "Corresponding Section": "The Group's Whistle-blowing Program",
+            "Page": "32"
+          },
+          {
+            "Main Issues": "102-18 Governance structure",
+            "Corresponding Section": "Advancing Corporate Governance, Organization of Cathay FHC CS Committee",
+            "Page": "04/26"
+          },
+          {
+            "Main Issues": "102-22 Composition of the highest governance body and its committees",
+            "Corresponding Section": "Board Diversity",
+            "Page": "27"
+          },
+          {
+            "Main Issues": "102-24 Nominating and selecting the highest governance body",
+            "Corresponding Section": "Professional Qualifications, Independence, and Attendance of the Board",
+            "Page": "26"
+          },
+          {
+            "Main Issues": "102-28 Evaluating the highest governance body's performance",
+            "Corresponding Section": "Board Performance Evaluation and Third Party Certification",
+            "Page": "27"
+          },
+          {
+            "Main Issues": "102-30 Effectiveness of risk management processes",
+            "Corresponding Section": "Strengthening Risk Management and Internal Control",
+            "Page": "28"
+          },
+          {
+            "Main Issues": "102-33 Communicating critical concerns",
+            "Corresponding Section": "Materiality Analysis",
+            "Page": "14"
+          },
+          {
+            "Main Issues": "102-40 List of stakeholder groups",
+            "Corresponding Section": "Stakeholder Engagement",
+            "Page": "14"
+          },
+          {
+            "Main Issues": "102-41 Collective bargaining agreements",
+            "Corresponding Section": "N/A, there were no collective bargaining agreements",
+            "Page": "14"
+          },
+          {
+            "Main Issues": "102-42 Identifying and selecting stakeholders",
+            "Corresponding Section": "Stakeholder Engagement",
+            "Page": "14"
+          },
+          {
+            "Main Issues": "102-43 Approach to stakeholder engagement",
+            "Corresponding Section": "Stakeholder Engagement",
+            "Page": "14"
+          },
+          {
+            "Main Issues": "102-44 Key topics and concerns raised",
+            "Corresponding Section": "Materiality Analysis",
+            "Page": "14"
+          },
+          {
+            "Main Issues": "102-45 Entities included in the consolidated financial statements",
+            "Corresponding Section": "Response to the GRI",
+            "Page": "15"
+          },
+          {
+            "Main Issues": "102-46 Defining report content and topic boundaries",
+            "Corresponding Section": "Response to the GRI",
+            "Page": "15"
+          },
+          {
+            "Main Issues": "102-47 List of material topics",
+            "Corresponding Section": "Materiality Analysis",
+            "Page": "14"
+          },
+          {
+            "Main Issues": "102-48 Restatements of information",
+            "Corresponding Section": "N/A, there were no restatement of information",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-49 Changes in reporting",
+            "Corresponding Section": "N/A, there were no change in reporting",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-50 Reporting period",
+            "Corresponding Section": "About this Report",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-51 Date of most recent report",
+            "Corresponding Section": "About this Report",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-52 Reporting cycle",
+            "Corresponding Section": "About this Report",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-53 Contact point for questions regarding the report",
+            "Corresponding Section": "About this Report",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-54 Claims of reporting in accordance with the GRI Standards",
+            "Corresponding Section": "About this Report",
+            "Page": "00"
+          },
+          {
+            "Main Issues": "102-55 GRI content index",
+            "Corresponding Section": "Appendix",
+            "Page": "78"
+          },
+          {
+            "Main Issues": "102-56 External assurance",
+            "Corresponding Section": "About this Report",
+            "Page": "00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "Economic Performance",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Business Performance, Task Force on Climate-Related Financial Disclosures (TCFD)",
+            "Page": "24/60"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "Cathay's Corporate Sustainability Vision, Business Performance, Task Force on Climate-Related Financial Disclosures (TCFD)",
+            "Page": "18/24/60"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Business Performance, Task Force on Climate-Related Financial Disclosures (TCFD)",
+            "Page": "24/60"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 201: Economic Performance 2016",
+        "items": [
+          {
+            "Main Issues": "201-1 Direct economic value generated and distributed",
+            "Corresponding Section": "Business Performance",
+            "Page": "24"
+          },
+          {
+            "Main Issues": "201-2 Financial implications and other risks and opportunities due to climate change",
+            "Corresponding Section": "Task Force on Climate-Related Financial Disclosures (TCFD)",
+            "Page": "60"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "Anticorruption",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Compliance",
+            "Page": "32"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "Cathay's Corporate Sustainability Vision, Compliance",
+            "Page": "18/32"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Compliance",
+            "Page": "32"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 205: Anticorruption 2016",
+        "items": [
+          {
+            "Main Issues": "205-1 Operations assessed for risks related to corruption",
+            "Corresponding Section": "Compliance",
+            "Page": "32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "Indirect Economic Impacts",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Leader in Sustainable Finance, Intellectual Capital",
+            "Page": "06/34"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "Leader in Sustainable Finance, Cathay's Corporate Sustainability Vision, Intellectual Capital",
+            "Page": "06/18/34"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Leader in Sustainable Finance, Cathay's Corporate Sustainability Vision, Intellectual Capital",
+            "Page": "06/18"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 203: Indirect Economic Impacts 2016",
+        "items": [
+          {
+            "Main Issues": "203-1 Infrastructure investments and services supported",
+            "Corresponding Section": "Sustainability Themed Investing/Lending",
+            "Page": "06"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "Employment",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Response to the GRI, Attracting Talents, Talent Retention and Happy Workplace",
+            "Page": "15/50/54"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "Cathay's Corporate Sustainability Vision, Attracting Talents, Talent Retention and Happy Workplace",
+            "Page": "18/50/54"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Talent Retention and Happy Workplace",
+            "Page": "54"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 401: Employment 2016",
+        "items": [
+          {
+            "Main Issues": "401-1 New employee hires and employee turnover",
+            "Corresponding Section": "Employee Composition and Diversity, Talent Retention and Happy Workplace",
+            "Page": "48/54"
+          },
+          {
+            "Main Issues": "401-2 Benefits provided to full-time employees that are not provided to temporary or part-time employees",
+            "Corresponding Section": "Talent Retention and Happy Workplace",
+            "Page": "54"
+          },
+          {
+            "Main Issues": "401-3 Parental leave",
+            "Corresponding Section": "Talent Retention and Happy Workplace",
+            "Page": "54"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "Customer Privacy",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Protecting Customers' Personal Information and Information Security",
+            "Page": "70"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "Cathay's Corporate Sustainability Vision, Protecting Customers' Personal Information and Information Security",
+            "Page": "18/70"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Protecting Customers' Personal Information and Information Security",
+            "Page": "70"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 418: Customer Privacy 2016",
+        "items": [
+          {
+            "Main Issues": "418-1 Substantiated complaints concerning breaches of customer privacy and losses of customer data",
+            "Corresponding Section": "Protecting Customers' Personal Information and Information Security",
+            "Page": "70"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "Socioeconomic Compliance",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "Cathay's Corporate Sustainability Vision, Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "18/33"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 419: Socioeconomic Compliance 2016",
+        "items": [
+          {
+            "Main Issues": "419-1 Non-compliance with laws and regulations in the social and economic area",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "Product Portfolio",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Green Finance, Prosper with the Community",
+            "Page": "36/39"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "Cathay's Corporate Sustainability Vision, Green Finance, Prosper with the Community",
+            "Page": "18/36/39"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Green Finance, Prosper with the Community",
+            "Page": "36/39"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI FS8: Monetary value of products and services designed to deliver a specific environmental benefit for each business line broken down by purpose",
+        "items": [
+          {
+            "Main Issues": "FS8 Monetary value of products and services designed to deliver a specific environmental benefit for each business line broken down by purpose",
+            "Corresponding Section": "Green Finance, Prosper with the Community",
+            "Page": "39"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "Active Ownership",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Prosper with the Community",
+            "Page": "39"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "Sustainability Themed Investing/Lending, Green Finance",
+            "Page": "10/36"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Sustainability Themed Investing/Lending",
+            "Page": "10"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI FS11: Percentage of assets subject to positive and negative environment or social screening",
+        "items": [
+          {
+            "Main Issues": "FS11 Percentage of assets subject to positive and negative environment or social screening",
+            "Corresponding Section": "Sustainability Themed Investing/Lending",
+            "Page": "10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2018",
+    "source_pdf": "2018_Appendex.pdf",
+    "category": "Overviews",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Sustainability Themed Investing/Lending, Green Finance",
+            "Page": "10/36"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "Sustainability Themed Investing/Lending, Cathay's Corporate Sustainability Vision",
+            "Page": "10/18"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Sustainability Themed Investing/Lending",
+            "Page": "10"
+          }
+        ]
+      }
+    ]
+  }
+]

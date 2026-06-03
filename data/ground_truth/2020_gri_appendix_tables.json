@@ -1,0 +1,641 @@
+[
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "General Disclosures",
+    "standards": [
+      {
+        "GRI Standards": "GRI 102: General Disclosures",
+        "items": [
+          {
+            "Main Issues": "102-1 Name of the organization",
+            "Corresponding Section": "About This Report",
+            "Page": "90"
+          },
+          {
+            "Main Issues": "102-2 Activities, brands, products, and services",
+            "Corresponding Section": "Overview of Operations",
+            "Page": "03"
+          },
+          {
+            "Main Issues": "102-3 Location of headquarters",
+            "Corresponding Section": "Overview of Operations",
+            "Page": "03"
+          },
+          {
+            "Main Issues": "102-4 Location of operations",
+            "Corresponding Section": "Overview of Operations",
+            "Page": "03"
+          },
+          {
+            "Main Issues": "102-5 Ownership and legal form",
+            "Corresponding Section": "About This Report",
+            "Page": "90"
+          },
+          {
+            "Main Issues": "102-6 Markets served",
+            "Corresponding Section": "Overview of Operations",
+            "Page": "03"
+          },
+          {
+            "Main Issues": "102-7 Scale of the organization",
+            "Corresponding Section": "Overview of Operations",
+            "Page": "03"
+          },
+          {
+            "Main Issues": "102-8 Information on employees and other workers",
+            "Corresponding Section": "Workplace Empowerment - Employee Composition and Diversity / Appendix - Human Resources Performance Data",
+            "Page": "60 / 94"
+          },
+          {
+            "Main Issues": "102-9 Supply chain",
+            "Corresponding Section": "Sustainable Environment - Sustainable Procurement",
+            "Page": "44"
+          },
+          {
+            "Main Issues": "102-10 Significant changes to the organization and its supply chain",
+            "Corresponding Section": "N/A",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "102-11 Precautionary Principle or approach",
+            "Corresponding Section": "Risk Management and Internal Control",
+            "Page": "78"
+          },
+          {
+            "Main Issues": "102-12 External initiatives",
+            "Corresponding Section": "Sustainable Finance",
+            "Page": "15"
+          },
+          {
+            "Main Issues": "102-13 Membership of associations",
+            "Corresponding Section": "Ethics and Compliance",
+            "Page": "75"
+          },
+          {
+            "Main Issues": "102-14 Statement from senior decision-maker",
+            "Corresponding Section": "Message from the Chairman",
+            "Page": "02"
+          },
+          {
+            "Main Issues": "102-15 Key impacts, risks, and opportunities",
+            "Corresponding Section": "Risk Management and Internal Control",
+            "Page": "78"
+          },
+          {
+            "Main Issues": "102-16 Values, principles, standards, and norms of behavior",
+            "Corresponding Section": "About this report / Sustainability Governance and Strategies / Corporate Governance",
+            "Page": "90 / 07 / 73"
+          },
+          {
+            "Main Issues": "102-17 Mechanisms for advice and concerns about ethics",
+            "Corresponding Section": "Ethics and Compliance",
+            "Page": "75"
+          },
+          {
+            "Main Issues": "102-18 Governance structure",
+            "Corresponding Section": "Sustainability Governance and Strategies / Corporate Governance",
+            "Page": "07 / 73"
+          },
+          {
+            "Main Issues": "102-22 Composition of the highest governance body and its committees",
+            "Corresponding Section": "Corporate Governance - Board Diversity",
+            "Page": "74"
+          },
+          {
+            "Main Issues": "102-24 Nominating and selecting the highest governance body",
+            "Corresponding Section": "Corporate Governance - Professional Qualifications and Independence of the Board",
+            "Page": "73"
+          },
+          {
+            "Main Issues": "102-28 Evaluating the highest governance body's performance",
+            "Corresponding Section": "Corporate Governance - Board Performance Evaluation",
+            "Page": "74"
+          },
+          {
+            "Main Issues": "102-30 Effectiveness of risk management processes",
+            "Corresponding Section": "Risk Management and Internal Control",
+            "Page": "78"
+          },
+          {
+            "Main Issues": "102-33 Communicating critical concerns",
+            "Corresponding Section": "CS Issue Materiality Analysis and Stakeholder Engagement",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "102-40 List of stakeholder groups",
+            "Corresponding Section": "CS Issue Materiality Analysis and Stakeholder Engagement",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "102-41 Collective bargaining agreements",
+            "Corresponding Section": "N/A",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "102-42 Identifying and selecting stakeholders",
+            "Corresponding Section": "CS Issue Materiality Analysis and Stakeholder Engagement",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "102-43 Approach to stakeholder engagement",
+            "Corresponding Section": "CS Issue Materiality Analysis and Stakeholder Engagement",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "102-44 Key topics and concerns raised",
+            "Corresponding Section": "CS Issue Materiality Analysis and Stakeholder Engagement",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "102-45 Entities included in the consolidated financial statements",
+            "Corresponding Section": "Response to the GRI",
+            "Page": "12"
+          },
+          {
+            "Main Issues": "102-46 Defining report content and topic boundaries",
+            "Corresponding Section": "Response to the GRI",
+            "Page": "12"
+          },
+          {
+            "Main Issues": "102-47 List of material topics",
+            "Corresponding Section": "CS Issue Materiality Analysis and Stakeholder Engagement",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "102-48 Restatements of information",
+            "Corresponding Section": "N/A",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "102-49 Changes in reporting",
+            "Corresponding Section": "CS Issue Materiality Analysis and Stakeholder Engagement",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "102-50 Reporting period",
+            "Corresponding Section": "About This Report",
+            "Page": "90"
+          },
+          {
+            "Main Issues": "102-51 Date of most recent report",
+            "Corresponding Section": "About This Report",
+            "Page": "90"
+          },
+          {
+            "Main Issues": "102-52 Reporting cycle",
+            "Corresponding Section": "About This Report",
+            "Page": "90"
+          },
+          {
+            "Main Issues": "102-53 Contact point for questions regarding the report About this Report",
+            "Corresponding Section": "About This Report",
+            "Page": "90"
+          },
+          {
+            "Main Issues": "102-54 Claims of reporting in accordance with the GRI Standards",
+            "Corresponding Section": "About This Report",
+            "Page": "90"
+          },
+          {
+            "Main Issues": "102-55 GRI content index",
+            "Corresponding Section": "Appendix",
+            "Page": "103"
+          },
+          {
+            "Main Issues": "102-56 External assurance",
+            "Corresponding Section": "About this Report",
+            "Page": "90"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Economic Performance",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder / 2. Sustainable Finance / 3. Climate",
+            "Page": "10 / 15 / 27"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "Overview of Operations / 3. Climate",
+            "Page": "03 / 27"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 201: Economic Performance 2016",
+        "items": [
+          {
+            "Main Issues": "201-1 Direct economic value generated and distributed",
+            "Corresponding Section": "Overview of Operations",
+            "Page": "03"
+          },
+          {
+            "Main Issues": "201-2 Financial implications and other risks and opportunities due to climate change",
+            "Corresponding Section": "3. Climate",
+            "Page": "27"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Customer Privacy",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder / 6.6 Service Quality and Customer Rights",
+            "Page": "10 / 82"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "6.6 Service Quality and Customer Rights",
+            "Page": "82"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 418: Customer Privacy 2016",
+        "items": [
+          {
+            "Main Issues": "418-1 Substantiated complaints concerning breaches of customer privacy and losses of customer data",
+            "Corresponding Section": "6.6 Service Quality and Customer Rights",
+            "Page": "82"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Socioeconomic Compliance",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder / 6.3 Ethics and Compliance",
+            "Page": "10 / 75"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "6.3 Ethics and Compliance",
+            "Page": "75"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 419: Socioeconomic Compliance 2016",
+        "items": [
+          {
+            "Main Issues": "419-1 Non-compliance with laws and regulations in the social and economic area",
+            "Corresponding Section": "6.3 Ethics and Compliance",
+            "Page": "75"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Product Portfolio",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder / 2. Sustainable Finance / 3. Climate",
+            "Page": "10 / 15 / 27"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "3. Climate",
+            "Page": "27"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Occupational Health and Safety",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder / 4.1 Health Promotion",
+            "Page": "10 / 46"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "4.1 Health Promotion",
+            "Page": "46"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 403: Occupational Health and Safety 2018",
+        "items": [
+          {
+            "Main Issues": "403-1 Occupational health and safety management system",
+            "Corresponding Section": "4.1 Health Promotion",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "403-2 Hazard identification, risk assessment, and incident investigation",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-3 Occupational health services",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-4 Worker participation, consultation, and communication on occupational health and safety",
+            "Corresponding Section": "4.1 Health Promotion",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "403-5 Worker training on occupational health and safety",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-6 Promotion of worker health",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-7 Prevention and mitigation of occupational health and safety impacts directly linked by business relationships",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "403-9 Work-related injuries",
+            "Corresponding Section": "",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Employment",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder\n5.1 Workplace Empowerment",
+            "Page": "10\n60"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "5.1 Workplace Empowerment",
+            "Page": "60"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 401: Employment 2016",
+        "items": [
+          {
+            "Main Issues": "401-1 New employee hires and employee turnover",
+            "Corresponding Section": "5.1 Workplace Empowerment",
+            "Page": "60"
+          },
+          {
+            "Main Issues": "401-2 Benefits provided to full-time employees that are not provided to temporary or part-time employees",
+            "Corresponding Section": "5.1 Workplace Empowerment",
+            "Page": "60"
+          },
+          {
+            "Main Issues": "401-3 Parental leave",
+            "Corresponding Section": "5.1 Workplace Empowerment",
+            "Page": "60"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Training and Education",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder\n5.1 Workplace Empowerment",
+            "Page": "10\n60"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "5.1 Workplace Empowerment",
+            "Page": "60"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 404: Training and Education 2016",
+        "items": [
+          {
+            "Main Issues": "404-1 Average hours of training per year per employee",
+            "Corresponding Section": "5.1 Workplace Empowerment",
+            "Page": "60"
+          },
+          {
+            "Main Issues": "404-2 Programs for upgrading employee skills and transition assistance programs",
+            "Corresponding Section": "5.1 Workplace Empowerment",
+            "Page": "60"
+          },
+          {
+            "Main Issues": "404-3 Percentage of employees receiving regular performance career development reviews",
+            "Corresponding Section": "5.1 Workplace Empowerment",
+            "Page": "60"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Customer Health and Safety",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder\n4.1 Health Promotion",
+            "Page": "10\n46"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "4.1 Health Promotion",
+            "Page": "46"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 416: Customer Health and Safety 2016",
+        "items": [
+          {
+            "Main Issues": "416-2 Incidents of non-compliance concerning the health and safety impacts of products and services",
+            "Corresponding Section": "4.1 Health Promotion\n6.3 Ethics and Compliance",
+            "Page": "46\n75"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Corporate Governance",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder\n6.2 Corporate Governance",
+            "Page": "10\n73"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "6.2 Corporate Governance",
+            "Page": "73"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Risk Management",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder\n6.4 Risk Management and Internal Control",
+            "Page": "10\n78"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "6.4 Risk Management and Internal Control",
+            "Page": "78"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2020",
+    "source_pdf": "2020_Appendex.pdf",
+    "category": "Information Security",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder",
+            "Page": "10"
+          },
+          {
+            "Main Issues": "103-2 The management approach and its components",
+            "Corresponding Section": "1.3 CS Issue Materiality Analysis and Stakeholder\n6.5 Information Security",
+            "Page": "10\n81"
+          },
+          {
+            "Main Issues": "103-3 Evaluation of the management approach",
+            "Corresponding Section": "6.5 Information Security",
+            "Page": "81"
+          }
+        ]
+      }
+    ]
+  }
+]

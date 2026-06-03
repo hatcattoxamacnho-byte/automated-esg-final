@@ -1,0 +1,927 @@
+[
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Management Approach",
+    "standards": [
+      {
+        "GRI Standards": "GRI 103: Management Approach 2016",
+        "items": [
+          {
+            "Main Issues": "103-1 Explanation of the material topic and its Boundaries",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33"
+          },
+          {
+            "Main Issues": "103-2 Management approach",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33-34"
+          },
+          {
+            "Main Issues": "103-3 Management approach evaluation",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "34"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Economic",
+    "standards": [
+      {
+        "GRI Standards": "GRI 201: Economic Performance 2016",
+        "items": [
+          {
+            "Main Issues": "201-1 Direct economic value generated and distributed",
+            "Corresponding Section": "Economic Performance",
+            "Page": "35"
+          },
+          {
+            "Main Issues": "201-2 Financial implications and other risks and opportunities due to climate change",
+            "Corresponding Section": "Climate Change",
+            "Page": "44-45"
+          },
+          {
+            "Main Issues": "201-3 Defined benefit plan obligations and other post-retirement benefit plans",
+            "Corresponding Section": "Employee Benefits",
+            "Page": "54"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Environmental",
+    "standards": [
+      {
+        "GRI Standards": "GRI 301: Materials 2016",
+        "items": [
+          {
+            "Main Issues": "301-1 Materials used by weight or volume",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "301-2 Reused water",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 302: Energy 2016",
+        "items": [
+          {
+            "Main Issues": "302-1 Energy consumption within the organization",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "302-2 Energy consumption outside of the organization",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "302-3 Energy intensity",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "302-4 Reduction of energy consumption",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "302-5 Reductions in energy requirements of products and services",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 303: Water and Effluents 2018",
+        "items": [
+          {
+            "Main Issues": "303-1 Interactions with water as a scarce resource",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "303-2 Management of water discharge and withdrawal",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 304: Biodiversity 2016",
+        "items": [
+          {
+            "Main Issues": "304-1 Operational sites located within, or adjacent to, protected areas and areas of high biodiversity value outside protected areas",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "304-2 Management investments, and procurement that could affect biodiversity",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          },
+          {
+            "Main Issues": "304-3, 304-4",
+            "Corresponding Section": "Resource Management",
+            "Page": "46"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 305: Emissions 2016",
+        "items": [
+          {
+            "Main Issues": "305-1 Direct (Scope 1) GHG emissions",
+            "Corresponding Section": "Resource Management",
+            "Page": "47"
+          },
+          {
+            "Main Issues": "305-2 Energy indirect (Scope 2) GHG emissions",
+            "Corresponding Section": "Resource Management",
+            "Page": "47"
+          },
+          {
+            "Main Issues": "305-3 Other indirect (Scope 3) GHG emissions",
+            "Corresponding Section": "Resource Management",
+            "Page": "47"
+          },
+          {
+            "Main Issues": "305-4 GHG emissions intensity",
+            "Corresponding Section": "Resource Management",
+            "Page": "47"
+          },
+          {
+            "Main Issues": "305-5 Reduction of GHG emissions",
+            "Corresponding Section": "Resource Management",
+            "Page": "47"
+          },
+          {
+            "Main Issues": "305-6 Emissions of ozone-depleting substances",
+            "Corresponding Section": "Resource Management",
+            "Page": "47"
+          },
+          {
+            "Main Issues": "305-7 Nitrogen oxides (NOx), sulfur oxides (SOx), and other significant air emissions",
+            "Corresponding Section": "Resource Management",
+            "Page": "47"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 306: Effluents and Waste 2016",
+        "items": [
+          {
+            "Main Issues": "306-1, 306-2, 306-3, 306-4",
+            "Corresponding Section": "Resource Management",
+            "Page": "47"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Social",
+    "standards": [
+      {
+        "GRI Standards": "GRI 401: Employment 2016",
+        "items": [
+          {
+            "Main Issues": "401-1 New employee hires and employee turnover",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          },
+          {
+            "Main Issues": "401-2 Benefits provided to full-time employees that are not universally offered to them",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          },
+          {
+            "Main Issues": "401-3 Parental leave",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 402: Employer Relations 2016",
+        "items": [
+          {
+            "Main Issues": "402-1 Minimum notice period between employer and employees (and their representatives)",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 403: Occupational Health and Safety 2018",
+        "items": [
+          {
+            "Main Issues": "403-1, 403-2, 403-3, 403-4, 403-5, 403-6, 403-7, 403-8, 403-9",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 404: Training and Education 2016",
+        "items": [
+          {
+            "Main Issues": "404-1 Average hours of training per year per employee",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          },
+          {
+            "Main Issues": "404-2 Programs for the development of managerial and technical employees",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          },
+          {
+            "Main Issues": "404-3 Percentage of employees receiving regular performance and career development reviews",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 405: Diversity and Equal Opportunity 2016",
+        "items": [
+          {
+            "Main Issues": "405-1 Diversity of governance bodies and employees",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          },
+          {
+            "Main Issues": "405-2 Ratio of basic salary and remuneration for women to men",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 406: Non-discrimination 2016",
+        "items": [
+          {
+            "Main Issues": "406-1 Incidents of discrimination and corrective actions taken",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 407: Freedom of Association and Collective Bargaining 2016",
+        "items": [
+          {
+            "Main Issues": "407-1 Operations and suppliers in which the right to freedom of association and collective bargaining may be at risk",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 408: Child Labor 2016",
+        "items": [
+          {
+            "Main Issues": "408-1 Operations and suppliers at significant risk for incidents of child labor",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 409: Forced or Compulsory Labor 2016",
+        "items": [
+          {
+            "Main Issues": "409-1 Operations and suppliers at significant risk for incidents of forced or compulsory labor",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 410: Military Employment 2016",
+        "items": [
+          {
+            "Main Issues": "410-1",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 411: Rights of Indigenous Peoples 2016",
+        "items": [
+          {
+            "Main Issues": "411-1",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 412: Human Rights Assessment 2016",
+        "items": [
+          {
+            "Main Issues": "412-1 Operations that have been subject to human rights reviews",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          },
+          {
+            "Main Issues": "412-2",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          },
+          {
+            "Main Issues": "412-3",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 413: Local Communities 2016",
+        "items": [
+          {
+            "Main Issues": "413-1 Operations with significant actual and potential negative impacts on local communities",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          },
+          {
+            "Main Issues": "413-2",
+            "Corresponding Section": "Human Resources",
+            "Page": "53"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 414: Supplier Social Assessment 2016",
+        "items": [
+          {
+            "Main Issues": "414-1 New suppliers that were screened using social criteria",
+            "Corresponding Section": "Supply Chain Management",
+            "Page": "57"
+          },
+          {
+            "Main Issues": "414-2",
+            "Corresponding Section": "Supply Chain Management",
+            "Page": "57"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 415: Non-discrimination 2016",
+        "items": [
+          {
+            "Main Issues": "415-1",
+            "Corresponding Section": "Supply Chain Management",
+            "Page": "57"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 416: Customer Health and Safety 2016",
+        "items": [
+          {
+            "Main Issues": "416-1",
+            "Corresponding Section": "Customer Service",
+            "Page": "59"
+          },
+          {
+            "Main Issues": "416-2",
+            "Corresponding Section": "Customer Service",
+            "Page": "59"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 417: Marketing Communications 2016",
+        "items": [
+          {
+            "Main Issues": "417-1",
+            "Corresponding Section": "Customer Service",
+            "Page": "59"
+          },
+          {
+            "Main Issues": "417-2",
+            "Corresponding Section": "Customer Service",
+            "Page": "59"
+          },
+          {
+            "Main Issues": "417-3",
+            "Corresponding Section": "Customer Service",
+            "Page": "59"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 418: Customer Privacy 2016",
+        "items": [
+          {
+            "Main Issues": "418-1",
+            "Corresponding Section": "Customer Service",
+            "Page": "59"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 419: Socioeconomic Compliance 2016",
+        "items": [
+          {
+            "Main Issues": "419-1",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Governance",
+    "standards": [
+      {
+        "GRI Standards": "GRI 207: Tax 2019",
+        "items": [
+          {
+            "Main Issues": "207-1 Approach to tax",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33"
+          },
+          {
+            "Main Issues": "207-2 Tax governance",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33"
+          },
+          {
+            "Main Issues": "207-3 Tax transparency",
+            "Corresponding Section": "Implementing Compliance with Global Financial Laws and Regulations",
+            "Page": "33"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Labor Practices and Decent Work",
+    "standards": [
+      {
+        "GRI Standards": "GRI 401: Employment 2016",
+        "items": [
+          {
+            "Main Issues": "401-1 New employee hires and employee turnover",
+            "Corresponding Section": "Table 16 New Employee Statistics",
+            "Page": "13"
+          },
+          {
+            "Main Issues": "401-1 New employee hires and employee turnover",
+            "Corresponding Section": "Table 17 Employee Turnover Statistics",
+            "Page": "13"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Diversity and Equal Opportunity",
+    "standards": [
+      {
+        "GRI Standards": "GRI 405: Diversity and Equal Opportunity 2016",
+        "items": [
+          {
+            "Main Issues": "405-1 Diversity of governance bodies and employees",
+            "Corresponding Section": "Table 14-2 Full-Time Employees - by Position & Region",
+            "Page": "13"
+          },
+          {
+            "Main Issues": "405-1 Diversity of governance bodies and employees",
+            "Corresponding Section": "Table 15-1 Inclusive Workplace - Employees with Disabilities",
+            "Page": "13"
+          },
+          {
+            "Main Issues": "405-1 Diversity of governance bodies and employees",
+            "Corresponding Section": "Table 15-2 Inclusive Workplace - Employee Nationality Distribution",
+            "Page": "13"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "General Disclosures 2021",
+    "standards": [
+      {
+        "GRI Standards": "GRI 2: General Disclosures 2021",
+        "items": [
+          {
+            "Main Issues": "2-1 Organizational details",
+            "Corresponding Section": "About Cathay FHC - Overview of Operations",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-2 Entities included in the organization's sustainability reporting",
+            "Corresponding Section": "",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-3 Reporting period, frequency and contact point",
+            "Corresponding Section": "7.1 About this Report",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-4 Restatements of information",
+            "Corresponding Section": "7.1 About this Report",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-5 External assurance",
+            "Corresponding Section": "7.1 About this Report",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-6 Activities, value chain and other business relationships",
+            "Corresponding Section": "7.9 Summary of Subject Matter Assured\n7.10 External Assurance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-7 Employees",
+            "Corresponding Section": "About Cathay FHC - Overview of Operations",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-8 Workers who are not employees",
+            "Corresponding Section": "7.2 ESG Performance Data Table 14 Full-Time Employees - by Position & Region",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-9 Governance structure and composition",
+            "Corresponding Section": "7.2 ESG Performance Data Table 14 Full-Time Employees - by Position & Region",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-10 Nomination and selection of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-11 Chair of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-12 Role of the highest governance body in overseeing the management of impacts",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-13 Delegation of responsibility for managing impacts",
+            "Corresponding Section": "1.1 Sustainable Governance & Management\n1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-14 Role of the highest governance body in sustainability reporting",
+            "Corresponding Section": "1.1 Sustainable Governance & Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-15 Conflicts of interest",
+            "Corresponding Section": "1.1 Sustainable Governance & Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-16 Communication of critical concerns",
+            "Corresponding Section": "6.1 Corporate governance\n1.1 Sustainable Governance & Management\n1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-17 Collective knowledge of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-18 Evaluation of the performance of the highest governance body",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-19 Remuneration policies",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-20 Process to determine remuneration",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-21 Annual total compensation ratio",
+            "Corresponding Section": "6.1 Corporate Governance",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-22 Statement on sustainable development strategy",
+            "Corresponding Section": "Message from the Chairman",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-23 Policy commitments",
+            "Corresponding Section": "6.3 Ethical Corporate Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-24 Embedding policy commitments",
+            "Corresponding Section": "6.3 Ethical Corporate Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-25 Processes to remediate negative impacts",
+            "Corresponding Section": "6.2 Risk Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-26 Mechanisms for seeking advice and raising concerns",
+            "Corresponding Section": "6.2 Risk Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-27 Compliance with laws and regulations",
+            "Corresponding Section": "6.3 Ethical Corporate Management\n4.1.4 Talent Attraction and Retention",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-28 Membership associations",
+            "Corresponding Section": "6.3 Ethical Corporate Management",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-29 Approach to stakeholder engagement",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "2-30 Collective bargaining agreements",
+            "Corresponding Section": "Cathay Life has established the \"Cathay Life Insurance Independent Trade Union\" in March 2024.",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Material Topics",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-1 Process to determine material topics",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "3-2 List of material topics",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          },
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Economic Performance",
+    "standards": [
+      {
+        "GRI Standards": "GRI 201: Economic Performance 2016",
+        "items": [
+          {
+            "Main Issues": "201-1 Direct economic value generated and distributed",
+            "Corresponding Section": "About Cathay FHC - Overview of Operations",
+            "Page": ""
+          },
+          {
+            "Main Issues": "201-2 Financial implications and other risks and opportunities due to climate change",
+            "Corresponding Section": "6.2 Risk Management",
+            "Page": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Employment",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": "-"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 401: Employment 2016",
+        "items": [
+          {
+            "Main Issues": "401-1 New employee hires and employee turnover",
+            "Corresponding Section": "7.2 ESG Performance Data\nTable 16 New Employee Statistics\nTable 17 Employee Turnover Statistics",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "401-2 Benefits provided to full-time employees that are not provided to temporary or part-time employees",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "401-3 Parental leave",
+            "Corresponding Section": "4.1 Workplace Empowerment\n7.2 ESG Performance Data\nTable 22 Parental Leave Statistics\nTable 23 Family Care/Maternity/Paternity Leave Statistics",
+            "Page": "-"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Occupational Health and Safety",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": "-"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 403: Occupational Health and Safety 2018",
+        "items": [
+          {
+            "Main Issues": "403-1 Occupational health and safety management system",
+            "Corresponding Section": "",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "403-2 Hazard identification, risk assessment, and incident investigation",
+            "Corresponding Section": "",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "403-3 Occupational health services",
+            "Corresponding Section": "",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "403-4 Worker participation, consultation, and communication on occupational health and safety",
+            "Corresponding Section": "3.1 Health Promotion",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "403-5 Worker training on occupational health and safety",
+            "Corresponding Section": "",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "403-6 Promotion of worker health",
+            "Corresponding Section": "",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "403-7 Prevention and mitigation of occupational health and safety impacts directly linked by business relationships",
+            "Corresponding Section": "",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "403-9 Work-related injuries",
+            "Corresponding Section": "",
+            "Page": "-"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Training and Education",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": "-"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 404: Training and Education 2016",
+        "items": [
+          {
+            "Main Issues": "404-1 Average hours of training per year per employee",
+            "Corresponding Section": "7.2 ESG Performance Data Table 21",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "404-2 Programs for upgrading employee skills and transition assistance programs",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": "-"
+          },
+          {
+            "Main Issues": "404-3 Percentage of employees receiving regular performance and career development reviews",
+            "Corresponding Section": "4.1 Workplace Empowerment",
+            "Page": "-"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Customer Health and Safety",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": "-"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 416: Customer Health and Safety 2016",
+        "items": [
+          {
+            "Main Issues": "416-2 Incidents of non-compliance concerning the health and safety impacts of products and services",
+            "Corresponding Section": "6.3 Ethical Corporate Management",
+            "Page": "Cathay FHC had no incidents of non-compliance concerning the health and safety impacts of products and services in 2023."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "year": "2023",
+    "source_pdf": "2023_Appendex.pdf",
+    "category": "Customer Privacy",
+    "standards": [
+      {
+        "GRI Standards": "GRI 3: Material Topics 2021",
+        "items": [
+          {
+            "Main Issues": "3-3 Management of material topic",
+            "Corresponding Section": "1.3 Stakeholder Engagement and Materiality Analysis",
+            "Page": "-"
+          }
+        ]
+      },
+      {
+        "GRI Standards": "GRI 418: Customer Privacy 2016",
+        "items": [
+          {
+            "Main Issues": "418-1 Substantiated complaints concerning breaches of customer privacy and losses of customer data",
+            "Corresponding Section": "6.3 Ethical Corporate Management",
+            "Page": "-"
+          }
+        ]
+      }
+    ]
+  }
+]
