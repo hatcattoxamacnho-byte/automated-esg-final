@@ -1,0 +1,18 @@
+# Secrets / local env
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db

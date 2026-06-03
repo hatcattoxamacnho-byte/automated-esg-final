@@ -1,0 +1,689 @@
+{
+  "year": "2024",
+  "method": "RAG+LLM (deepseek-chat)",
+  "predictions": [
+    {
+      "code": "2-1",
+      "title": "Organizational details",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "About Cathay Fhc"
+      ],
+      "pages": [
+        9
+      ],
+      "score": 1.0,
+      "evidence": "Cathay Financial Holdings (hereinafter “Cathay FHC,” including Cathay Life, Cathay United Bank, Cathay Century, Cathay Securities, Cathay SITE, and Cathay Venture) ... location of its headquarters ... countries of operation"
+    },
+    {
+      "code": "2-2",
+      "title": "Entities included in the organization's sustainability reporting",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 0.2,
+      "evidence": "The report does not explicitly list entities included in sustainability reporting. However, section 1.3 discusses stakeholder engagement and materiality analysis, which may imply the scope of reporting but does not directly address GRI 2-2."
+    },
+    {
+      "code": "2-3",
+      "title": "Reporting period, frequency and contact point",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "7.1 About this Report"
+      ],
+      "pages": [
+        193
+      ],
+      "score": 1.0,
+      "evidence": "Reporting Period: ... Sustainability Report 2024 published in July 2025 ... The latest report was published in July 2024. The next report is slated to be published in July 2026."
+    },
+    {
+      "code": "2-4",
+      "title": "Restatements of information",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "None of the candidate sections contain information about restatements of previously reported information."
+    },
+    {
+      "code": "2-5",
+      "title": "External assurance",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "7.11 Independent Assurance Statement"
+      ],
+      "pages": [
+        230
+      ],
+      "score": 1.0,
+      "evidence": "INDEPENDENT ASSURANCE OPINION STATEMENT ... Cathay Financial Holdings 2024 Sustainability Report ... The British Standards Institution ..."
+    },
+    {
+      "code": "2-6",
+      "title": "Activities, value chain and other business relationships",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 0.9,
+      "evidence": "1.3 Stakeholder Engagement and Materiality Analysis"
+    },
+    {
+      "code": "2-7",
+      "title": "Employees",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        101
+      ],
+      "score": 0.9,
+      "evidence": "4.1 Workplace Empowerment"
+    },
+    {
+      "code": "2-8",
+      "title": "Workers who are not employees",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "No candidate section contains information about workers who are not employees, such as total number, types, or compensation ratios."
+    },
+    {
+      "code": "2-9",
+      "title": "Governance structure and composition",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.1 Corporate Governance"
+      ],
+      "pages": [
+        157
+      ],
+      "score": 1.0,
+      "evidence": "describes its governance structure, including committees of the highest governance body; lists the committees (Audit, Remuneration, Corporate Governance and Nomination, Risk Management, Corporate Sustainability); describes composition by executive/non-executive, independence, tenure."
+    },
+    {
+      "code": "2-10",
+      "title": "Nomination and selection of the highest governance body",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.1 Corporate Governance"
+      ],
+      "pages": [
+        157
+      ],
+      "score": 0.95,
+      "evidence": "The Corporate Governance and Nomination Committee ... Nominates Cathay director candidates and reviews their qualifications"
+    },
+    {
+      "code": "2-11",
+      "title": "Chair of the highest governance body",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.1 Corporate Governance"
+      ],
+      "pages": [
+        157
+      ],
+      "score": 1.0,
+      "evidence": "the chairman acting as its head. The chairman's role is to oversee the company's overall management operation and does not hold any senior leadership management positions."
+    },
+    {
+      "code": "2-12",
+      "title": "Role of the highest governance body in overseeing the management of impacts",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.2 Risk Management"
+      ],
+      "pages": [
+        161
+      ],
+      "score": 0.9,
+      "evidence": "the board serves as the ultimate governing body for our risk management framework and is responsible for overseeing the company's operational management. The Risk Management Committee...reviews risk management policies and guidelines..."
+    },
+    {
+      "code": "2-13",
+      "title": "Delegation of responsibility for managing impacts",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.2 Risk Management"
+      ],
+      "pages": [
+        161
+      ],
+      "score": 0.9,
+      "evidence": "The board serves as the ultimate governing body for our risk management framework... The Risk Management Committee... composed of at least three directors... An independent director serves as the chair... The company has also developed specific risk management guidelines... The results of risk management implementation efforts are regularly reported to the Risk Management Committee and the board."
+    },
+    {
+      "code": "2-14",
+      "title": "Role of the highest governance body in sustainability reporting",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "7.1 About this Report"
+      ],
+      "pages": [
+        193
+      ],
+      "score": 0.9,
+      "evidence": "The highest governing body oversees the sustainability report and approves the content of the report."
+    },
+    {
+      "code": "2-15",
+      "title": "Conflicts of interest",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.1 Corporate Governance"
+      ],
+      "pages": [
+        157
+      ],
+      "score": 0.9,
+      "evidence": "The Audit Committee ... reviews directors' conflicts of interest"
+    },
+    {
+      "code": "2-16",
+      "title": "Communication of critical concerns",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 0.9,
+      "evidence": "Cathay FHC engages with stakeholders through diverse channels and mechanisms to listen to, understand, and respond to their voices and needs."
+    },
+    {
+      "code": "2-17",
+      "title": "Collective knowledge of the highest governance body",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.1 Corporate Governance"
+      ],
+      "pages": [
+        157
+      ],
+      "score": 0.9,
+      "evidence": "The board has also resolved that a Corporate Sustainability Committee has been formally established under the board, effective January 1, 2025, to further elevate the board's role in driving sustainability governance."
+    },
+    {
+      "code": "2-18",
+      "title": "Evaluation of the performance of the highest governance body",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.1 Corporate Governance"
+      ],
+      "pages": [
+        157
+      ],
+      "score": 0.9,
+      "evidence": "evaluates the operation of the board rules and Corporate Governance Best Practice Principles"
+    },
+    {
+      "code": "2-19",
+      "title": "Remuneration policies",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.1 Corporate Governance"
+      ],
+      "pages": [
+        157
+      ],
+      "score": 0.9,
+      "evidence": "The Remuneration Committee enhances the director and senior management performance and remuneration policy/system; establishes remuneration for directors and senior management."
+    },
+    {
+      "code": "2-20",
+      "title": "Process to determine remuneration",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.1 Corporate Governance"
+      ],
+      "pages": [
+        157
+      ],
+      "score": 0.95,
+      "evidence": "The Remuneration Committee ... enhances the director and senior management performance and remuneration policy/system; establishes remuneration for directors and senior management."
+    },
+    {
+      "code": "2-21",
+      "title": "Annual total compensation ratio",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "None of the candidate sections contain the required compensation ratio data."
+    },
+    {
+      "code": "2-22",
+      "title": "Statement on sustainable development strategy",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 0.9,
+      "evidence": "Cathay FHC engages with stakeholders ... to listen to, understand, and respond to their voices and needs. ... Cathay FHC conducts annual materiality analyses ... to identify material topics ... shape stakeholder engagement strategies, and inform the internal development of its sustainability strategy blueprint."
+    },
+    {
+      "code": "2-23",
+      "title": "Policy commitments",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 0.9,
+      "evidence": "Cathay FHC engages with stakeholders in accordance with the four fundamental principles outlined in AA1000 Stakeholder Engagement Standard (AA1000 SES): Materiality, Inclusivity, Responsiveness, and Impact."
+    },
+    {
+      "code": "2-24",
+      "title": "Embedding policy commitments",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.3 Ethical Corporate Management"
+      ],
+      "pages": [
+        180
+      ],
+      "score": 0.9,
+      "evidence": "Cathay FHC has established the 'Policy and Code of Operation Integrity', the 'Procedures and Guidelines of Integrity Management Operation', and the Code of Conduct for Employee.' These policies require employees to comply with internal regulations, prohibit unethical behavior... The Sustainable Governance Task Force under Cathay's ESG Strategy Committee promotes group-wide ethical corporate management... It reports its implementation status to the board of directors at least once a year."
+    },
+    {
+      "code": "2-25",
+      "title": "Processes to remediate negative impacts",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 0.9,
+      "evidence": "Cathay FHC engages with stakeholders through diverse channels and mechanisms to listen to, understand, and respond to their voices and needs."
+    },
+    {
+      "code": "2-26",
+      "title": "Mechanisms for seeking advice and raising concerns",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.3 Ethical Corporate Management"
+      ],
+      "pages": [
+        180
+      ],
+      "score": 0.95,
+      "evidence": "We have established clear reporting channels following our 'Code of Conduct for Reporting Unethical or Dishonest Cases' and the group's reporting mechanism. We have also established a response protocol to ensure that all reports are thoroughly investigated, and that the legal rights of whistleblowers and any other relevant personnel are protected throughout the process."
+    },
+    {
+      "code": "2-27",
+      "title": "Compliance with laws and regulations",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.3 Ethical Corporate Management"
+      ],
+      "pages": [
+        180
+      ],
+      "score": 0.9,
+      "evidence": "Compliance with laws such as the Company Act, Securities and Exchange Act, Business Entity Accounting Act, Political Donations Act, Anti-Corruption Act, Government Procurement Act, and the Act on Recusal of Public Servants Due to Conflicts of Interest, as well as regulations for listed companies or other related regulations, is a fundamental prerequisite for implementing integrity practices."
+    },
+    {
+      "code": "2-28",
+      "title": "Membership associations",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "6.3 Ethical Corporate Management"
+      ],
+      "pages": [
+        180
+      ],
+      "score": 1.0,
+      "evidence": "Cathay has long been actively involved in various industry associations. Cathay FHC President Lee Chang-Keng currently serves as the Managing Director of the Bankers Association of the Republic of China... For details on Cathay FHC and its subsidiaries' participation in industry associations, please refer Table 33 in the Appendix."
+    },
+    {
+      "code": "2-29",
+      "title": "Approach to stakeholder engagement",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 1.0,
+      "evidence": "Cathay FHC engages with stakeholders in accordance with the four fundamental principles... identified nine major stakeholder groups... We engage with stakeholders through diverse channels and mechanisms..."
+    },
+    {
+      "code": "2-30",
+      "title": "Collective bargaining agreements",
+      "standard": "GRI 2: General Disclosures 2021",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "None of the candidate sections contain information about collective bargaining agreements or the percentage of employees covered."
+    },
+    {
+      "code": "3-1",
+      "title": "Process to determine material topics",
+      "standard": "GRI 3: Material Topics 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 1.0,
+      "evidence": "Cathay FHC conducts annual materiality analyses in accordance with the 'GRI Universal Standards 2021' and 'GRI 3: Material Topics 2021.' ... This process is used to identify material topics for 2024, shape stakeholder engagement strategies, and inform the internal development of its sustainability strategy blueprint."
+    },
+    {
+      "code": "3-2",
+      "title": "List of material topics",
+      "standard": "GRI 3: Material Topics 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 1.0,
+      "evidence": "A total of 19 material topics were identified, confirmed by the ESG Strategy Committee, and subsequently reported to the Corporate Sustainability Committee and the Board of Directors."
+    },
+    {
+      "code": "3-3",
+      "title": "Management of material topic",
+      "standard": "GRI 3: Material Topics 2021",
+      "sections": [
+        "1.3 Stakeholder Engagement"
+      ],
+      "pages": [
+        22
+      ],
+      "score": 0.95,
+      "evidence": "Cathay FHC conducts annual materiality analyses in accordance with the 'GRI Universal Standards 2021' and 'GRI 3: Material Topics 2021.' ... This process is used to identify material topics for 2024, shape stakeholder engagement strategies, and inform the internal development of its sustainability strategy blueprint."
+    },
+    {
+      "code": "201-1",
+      "title": "Direct economic value generated and distributed",
+      "standard": "GRI 201: Economic Performance 2016",
+      "sections": [
+        "About Cathay Fhc"
+      ],
+      "pages": [
+        9
+      ],
+      "score": 0.9,
+      "evidence": "Cathay FHC posted a consolidated after-tax profit of NT$111.2 billion (US$3.39 billion), the second highest in the company’s history, and earnings per share of NT$7.29."
+    },
+    {
+      "code": "201-2",
+      "title": "Financial implications and other risks and opportunities due to climate change",
+      "standard": "GRI 201: Economic Performance 2016",
+      "sections": [
+        "6.2 Risk Management"
+      ],
+      "pages": [
+        161
+      ],
+      "score": 0.9,
+      "evidence": "6.2.5 Climate and Nature-Related Financial Disclosures_Strategy_Identification of Material Climate/Nature Risks and Opportunities"
+    },
+    {
+      "code": "305-1",
+      "title": "Direct (Scope 1) GHG emissions",
+      "standard": "GRI 305: Emissions 2016",
+      "sections": [
+        "2.2 Environmental Sustainability"
+      ],
+      "pages": [
+        58
+      ],
+      "score": 0.9,
+      "evidence": "For more information on Cathay FHC's 2024 GHG inventory and progress in Green Operations, please refer to Tables 7 and 8 respectively in the Appendix."
+    },
+    {
+      "code": "305-2",
+      "title": "Energy indirect (Scope 2) GHG emissions",
+      "standard": "GRI 305: Emissions 2016",
+      "sections": [
+        "7.2 ESG Performance Data"
+      ],
+      "pages": [
+        195
+      ],
+      "score": 0.9,
+      "evidence": "Table 2 Investment and Lending Portfolio Financed Emissions (Note 1) ... Financed emissions from investment and lending portfolios originate from the Scope 1 and Scope 2 emissions of the investees and borrowers."
+    },
+    {
+      "code": "305-3",
+      "title": "Other indirect (Scope 3) GHG emissions",
+      "standard": "GRI 305: Emissions 2016",
+      "sections": [
+        "2.1 Low-Carbon Economy"
+      ],
+      "pages": [
+        39
+      ],
+      "score": 0.9,
+      "evidence": "Portfolio temperature of listed equities & bonds S1+S2+S3 2.9℃"
+    },
+    {
+      "code": "305-4",
+      "title": "GHG emissions intensity",
+      "standard": "GRI 305: Emissions 2016",
+      "sections": [
+        "7.2 ESG Performance Data"
+      ],
+      "pages": [
+        195
+      ],
+      "score": 0.9,
+      "evidence": "Table 2 Investment and Lending Portfolio Financed Emissions"
+    },
+    {
+      "code": "401-1",
+      "title": "New employee hires and employee turnover",
+      "standard": "GRI 401: Employment 2016",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "None of the provided sections contain data on new employee hires and turnover."
+    },
+    {
+      "code": "401-2",
+      "title": "Benefits provided to full-time employees that are not provided to temporary or part-time employees",
+      "standard": "GRI 401: Employment 2016",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "None of the candidate sections contain information about benefits provided to full-time employees that are not provided to temporary or part-time employees."
+    },
+    {
+      "code": "401-3",
+      "title": "Parental leave",
+      "standard": "GRI 401: Employment 2016",
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        101
+      ],
+      "score": 0.9,
+      "evidence": "4.1 Workplace Empowerment"
+    },
+    {
+      "code": "403-1",
+      "title": "Occupational health and safety management system",
+      "standard": "GRI 403: Occupational Health and Safety 2018",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "None of the candidate sections describe an occupational health and safety management system for workers."
+    },
+    {
+      "code": "403-2",
+      "title": "Hazard identification, risk assessment, and incident investigation",
+      "standard": "GRI 403: Occupational Health and Safety 2018",
+      "sections": [
+        "6.2 Risk Management"
+      ],
+      "pages": [
+        161
+      ],
+      "score": 0.9,
+      "evidence": "Cathay FHC has established its Risk Management Policy ... The company has also developed specific risk management guidelines and metrics for risk. ... the company conducts scenario analyses and stress testing to assess potential impacts. ... The company adopts a Three Lines of Defense internal control mechanism, under which responsibilities for identifying, measuring, and controlling risks are assigned ..."
+    },
+    {
+      "code": "403-3",
+      "title": "Occupational health services",
+      "standard": "GRI 403: Occupational Health and Safety 2018",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "None of the candidate sections describe occupational health services for workers, their quality assurance, or access facilitation."
+    },
+    {
+      "code": "403-4",
+      "title": "Worker participation, consultation, and communication on occupational health and safety",
+      "standard": "GRI 403: Occupational Health and Safety 2018",
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        101
+      ],
+      "score": 1.0,
+      "evidence": "4.1 Workplace Empowerment includes employee training and engagement, but does not explicitly describe worker participation in OHS management system. However, no other section covers OHS worker participation. Based on the given candidates, none directly address GRI 403-4. Therefore, reported is false."
+    },
+    {
+      "code": "403-5",
+      "title": "Worker training on occupational health and safety",
+      "standard": "GRI 403: Occupational Health and Safety 2018",
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        101
+      ],
+      "score": 0.9,
+      "evidence": "Digital training: In 2024, aim for a completion rate of 50% in digital skills training programs; Sustainability training: Completion rate of foundational ESG online courses; Three-hour ESG Sustainable Finance course"
+    },
+    {
+      "code": "403-6",
+      "title": "Promotion of worker health",
+      "standard": "GRI 403: Occupational Health and Safety 2018",
+      "sections": [
+        "3.1 Health Promotion"
+      ],
+      "pages": [
+        74
+      ],
+      "score": 0.95,
+      "evidence": "Health promotion project participants (No. of members) 1.2 million members ... Number of members supported in health management ... FitBack platform ... health ecosystem"
+    },
+    {
+      "code": "403-7",
+      "title": "Prevention and mitigation of occupational health and safety impacts directly linked by business relationships",
+      "standard": "GRI 403: Occupational Health and Safety 2018",
+      "sections": [
+        "5.2 Responsible Investment/Lending"
+      ],
+      "pages": [
+        129
+      ],
+      "score": 0.9,
+      "evidence": "Cathay adheres to the UN Principles for Responsible Investment (PRI) and the Principles for Responsible Banking (PRB), and is a signatory to the Equator Principles (EPs). By establishing a comprehensive framework for responsible investment and lending, Cathay aims to generate stable and positive impacts on society."
+    },
+    {
+      "code": "403-9",
+      "title": "Work-related injuries",
+      "standard": "GRI 403: Occupational Health and Safety 2018",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "None of the candidate sections contain data on work-related injuries."
+    },
+    {
+      "code": "404-1",
+      "title": "Average hours of training per year per employee",
+      "standard": "GRI 404: Training and Education 2016",
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        101
+      ],
+      "score": 0.9,
+      "evidence": "Digital training: In 2024, aim for a completion rate of 50% in digital skills training programs; Sustainability training: Completion rate of foundational ESG online courses 90%"
+    },
+    {
+      "code": "404-2",
+      "title": "Programs for upgrading employee skills and transition assistance programs",
+      "standard": "GRI 404: Training and Education 2016",
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        101
+      ],
+      "score": 0.95,
+      "evidence": "Employee Reskilling - Identify future human resource needs, as well as the professional knowledge and skills to adapt to future trends. ... Employee Upskilling - Provide training materials that meet the different development needs of employees to ensure continuous improvement of their skills."
+    },
+    {
+      "code": "404-3",
+      "title": "Percentage of employees receiving regular performance and career development reviews",
+      "standard": "GRI 404: Training and Education 2016",
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        101
+      ],
+      "score": 0.9,
+      "evidence": "Percentage of employees scoring a 4 or higher on a 360-degree performance assessment"
+    },
+    {
+      "code": "416-2",
+      "title": "Incidents of non-compliance concerning the health and safety impacts of products and services",
+      "standard": "GRI 416: Customer Health and Safety 2016",
+      "sections": [],
+      "pages": [],
+      "score": 1.0,
+      "evidence": "No candidate section reports incidents of non-compliance concerning health and safety impacts of products and services."
+    },
+    {
+      "code": "418-1",
+      "title": "Substantiated complaints concerning breaches of customer privacy and losses of customer data",
+      "standard": "GRI 418: Customer Privacy 2016",
+      "sections": [
+        "6.5 Service Quality & Customer Rights"
+      ],
+      "pages": [
+        188
+      ],
+      "score": 0.9,
+      "evidence": "Cathay has established comprehensive complaint channels and dedicated units to handle customer complaints..."
+    }
+  ],
+  "metrics_section": {
+    "precision": 0.6,
+    "recall": 0.4219,
+    "f1": 0.4954,
+    "tp": 27,
+    "fp": 18,
+    "fn": 37
+  }
+}

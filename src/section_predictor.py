@@ -69,13 +69,34 @@ def load_section_map(path: Path, year: str) -> list[dict]:
     return data[year]
 
 
+# Inline per-section GRI annotations in the report body, e.g.
+# "GRI：2-12、2-13、2-14、2-16" or "GRI 2-22". Stripped so methods must detect
+# disclosures from CONTENT, not from the report's own GRI labels (anti-leakage).
+# Note: requires a code (\d-\d) right after GRI, so standard names like
+# "GRI 305: Emissions" or data like "Table 10-3" are NOT touched.
+_GRI_TAG_RE = re.compile(
+    r"GRI\s*[:：]?\s*\d{1,3}-\d{1,3}(?:\s*[、,，/&]?\s*(?:and\s*)?\d{1,3}-\d{1,3})*",
+    re.I,
+)
+
+
+def strip_gri_tags(text: str) -> str:
+    return _GRI_TAG_RE.sub(" ", text or "")
+
+
 def build_sections(
     pages: list[PageText],
     section_map: list[dict],
     index_range_0based: tuple[int, int] | None,
+    *,
+    strip_tags: bool = True,
 ) -> list[dict]:
-    """Turn the section map + page texts into chunked sections with text."""
-    by_page = {p.page_number: (p.text or "") for p in pages}
+    """Turn the section map + page texts into chunked sections with text.
+
+    By default strips the report's inline GRI annotations so detection is
+    content-based, not label-based (set strip_tags=False to keep them)."""
+    clean = strip_gri_tags if strip_tags else (lambda t: t or "")
+    by_page = {p.page_number: clean(p.text or "") for p in pages}
     total = max(by_page) if by_page else 0
     lo = (index_range_0based[0] + 1) if index_range_0based else None  # 1-based
     hi = (index_range_0based[1] + 1) if index_range_0based else None
@@ -132,22 +153,19 @@ def _norm(row):
     return row / m if m > 0 else row
 
 
-def predict_disclosures(
+def hybrid_scores(
     disclosures: list[dict],
     sections: list[dict],
     knowledge: dict,
     gri_kb: dict | None,
     *,
-    max_sections: int = 2,
-    rel_threshold: float = 0.90,
     embed_model=None,
     alpha: float = 0.4,
-) -> list[dict]:
-    """Predict section(s) per disclosure.
-
-    BM25 over section text; if `embed_model` is given, blend with page-level
-    semantic similarity (max-pooled to section): score = alpha*BM25 + (1-alpha)*embed.
-    """
+) -> np.ndarray:
+    """Per-(disclosure, section) relevance scores: BM25 over section text,
+    optionally blended with page-level embedding similarity (max-pooled).
+    Returns an (n_disclosures x n_sections) matrix. Shared by the BM25 predictor
+    and the LLM (RAG) verifier for candidate retrieval."""
     nsec = len(sections)
     bm25 = BM25Okapi([_tok(s["text"]) for s in sections]) if nsec else None
     qtexts = [d.get("title", "") + " " + " ".join(keywords_for_disclosure(d, knowledge, gri_kb))
@@ -174,14 +192,33 @@ def predict_disclosures(
                 if mask.any():
                     ES[:, si] = cos[:, mask].max(axis=1)
 
+    S = np.zeros((len(qtexts), nsec))
+    for i in range(len(qtexts)):
+        if not nsec:
+            continue
+        S[i] = (alpha * _norm(BM[i]) + (1 - alpha) * _norm(ES[i])) if ES is not None else BM[i]
+    return S
+
+
+def predict_disclosures(
+    disclosures: list[dict],
+    sections: list[dict],
+    knowledge: dict,
+    gri_kb: dict | None,
+    *,
+    max_sections: int = 2,
+    rel_threshold: float = 0.90,
+    embed_model=None,
+    alpha: float = 0.4,
+) -> list[dict]:
+    """Predict section(s) per disclosure via hybrid BM25 + embedding scores."""
+    nsec = len(sections)
+    S = hybrid_scores(disclosures, sections, knowledge, gri_kb,
+                      embed_model=embed_model, alpha=alpha)
+
     results = []
     for idx, d in enumerate(disclosures):
-        if nsec == 0:
-            row = np.zeros(0)
-        elif ES is not None:
-            row = alpha * _norm(BM[idx]) + (1 - alpha) * _norm(ES[idx])
-        else:
-            row = BM[idx]
+        row = S[idx] if nsec else np.zeros(0)
         picked = []
         top_score = 0.0
         if nsec:

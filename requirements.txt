@@ -12,5 +12,5 @@ numpy>=1.26
 sentence-transformers>=2.6.0   # pulls torch; for GPU, install the CUDA build of torch separately:
 #   pip install torch --index-url https://download.pytorch.org/whl/cu126
 
-# Optional: LLM mapping
-# openai>=1.0.0
+# LLM (RAG) verifier — OpenAI-compatible client (DeepSeek / Gemini / Groq / OpenAI)
+openai>=1.0.0

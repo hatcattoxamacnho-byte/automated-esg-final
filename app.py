@@ -263,7 +263,8 @@ if st.session_state.page == "upload":
                 mode = st.radio(
                     "Mapping mode",
                     ["GRI KB + Keywords", "LLM + GRI KB (needs API key)",
-                     "Section locator"],
+                     "Section locator", "Section locator + LLM (RAG)",
+                     "Section locator + Long-context (Gemini)"],
                     horizontal=True,
                 )
                 if mode.startswith("Section"):
@@ -288,6 +289,10 @@ if st.session_state.page == "upload":
 
             def _method_of(m: str) -> str:
                 if m.startswith("Section"):
+                    if "Long-context" in m or "Gemini" in m:
+                        return "section_lc"
+                    if "LLM" in m or "RAG" in m:
+                        return "section_llm"
                     return "section"
                 return "llm" if m.startswith("LLM") else "keyword"
 
@@ -322,14 +327,18 @@ if st.session_state.page == "upload":
                 "🎯 Section locator — try a sample report (has ground truth, so F1 is shown)</div>",
                 unsafe_allow_html=True,
             )
+            sample_method = _method_of(mode) if mode.startswith("Section") else "section"
+            st.caption(f"Samples run with: **{sample_method.replace('_', '+').upper()}** "
+                       "(matches the selected mapping mode if it's a Section locator).")
             sc = st.columns(3)
             for col, yr in zip(sc, ["2022", "2023", "2024"]):
                 if col.button(f"{yr} Cathay report", key=f"sample_{yr}",
                               use_container_width=True):
                     _launch({
-                        "method": "section", "is_sample": True,
+                        "method": sample_method, "is_sample": True,
                         "pdf_path": str(ROOT / "data" / "reports" / f"{yr}_Cathay_ESG_Report.pdf"),
-                        "use_llm": False, "demo_codes": None, "rebuild_kb": False,
+                        "use_llm": sample_method == "section_llm",
+                        "demo_codes": None, "rebuild_kb": False,
                     }, f"{yr}_Cathay_ESG_Report.pdf")
 
 # ══════════════════════════════════════════════════════════════════════════════
@@ -387,23 +396,26 @@ elif st.session_state.page == "processing":
                     pages = extract_pages(pdf_path)
                     s.update(label=f"PDF extracted — {len(pages)} pages", state="complete")
 
-                if method == "section":
-                    # ── NEW non-LLM method: section locator ──
+                if method in ("section", "section_llm", "section_lc"):
+                    # ── Section locator: hybrid (non-LLM) / RAG+LLM / long-context ──
+                    label = {"section": "BM25 + embedding",
+                             "section_llm": "RAG + LLM (DeepSeek)",
+                             "section_lc": "Long-context (Gemini)"}[method]
                     if params.get("is_sample"):
                         # Sample report: ground truth exists → compute F1.
                         year = detect_year(st.session_state.pdf_name)
-                        with st.status("Locating GRI disclosures to sections (BM25) + F1…",
+                        with st.status(f"Section locator ({label}) + F1…",
                                        expanded=True) as s:
-                            ev = evaluate_report(pages, year, ROOT)
+                            ev = evaluate_report(pages, year, ROOT, method=method)
                             s.update(label=f"Section F1 = {ev['section']['f1']:.3f} "
-                                           f"(vs {year} ground truth)", state="complete")
+                                           f"(vs {year} ground truth, {label})", state="complete")
                         stats = {"mode": "section", "pages_in_pdf": len(pages),
                                  "year": year, "section_eval": ev}
                     else:
                         # Custom upload: no ground truth → predictions only, no F1.
-                        with st.status("Building section map + locating GRI disclosures…",
+                        with st.status(f"Building section map + locating GRI disclosures ({label})…",
                                        expanded=True) as s:
-                            res = predict_report(pdf_path, pages, ROOT)
+                            res = predict_report(pdf_path, pages, ROOT, method=method)
                             s.update(label=f"Located {res['n_disclosures']} disclosures "
                                            f"across {res['n_sections']} sections",
                                      state="complete")

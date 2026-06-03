@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Baseline run: non-LLM (BM25) section prediction + F1 vs ground truth.
+"""Section prediction + F1 vs ground truth.
 
-    python scripts/run_section_eval.py            # all years
+    python scripts/run_section_eval.py               # hybrid BM25+embedding (non-LLM)
     python scripts/run_section_eval.py 2024
+    python scripts/run_section_eval.py --llm         # RAG: retrieval + LLM verifier (DeepSeek)
+    python scripts/run_section_eval.py --longcontext # whole-report long-context (Gemini)
 """
 from __future__ import annotations
 
@@ -13,10 +15,16 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from dotenv import load_dotenv
+
+load_dotenv(ROOT / ".env")
+
 from src.pdf_extractor import extract_pages
 from src.gri_standards import load_gri_standards_kb
 from src.section_predictor import build_sections, get_embedder, load_section_map, predict_disclosures
 from src.section_evaluator import evaluate, load_ground_truth
+from src.section_llm_verifier import get_llm_client, verify_disclosures
+from src.section_longcontext import get_longcontext_client, map_all_longcontext
 
 SECTION_MAPS = ROOT / "config" / "section_maps.json"
 KNOWLEDGE = ROOT / "config" / "esg_knowledge.json"
@@ -38,7 +46,7 @@ def unique_query_disclosures(appendix_path: Path) -> list[dict]:
     return out
 
 
-def run_year(year: str) -> dict:
+def run_year(year: str, method: str = "section", llm=None, model=None) -> dict:
     pdf = ROOT / "data" / "reports" / f"{year}_Cathay_ESG_Report.pdf"
     appendix = GT_DIR / f"{year}_appendix.json"
     pages = extract_pages(pdf)
@@ -52,29 +60,59 @@ def run_year(year: str) -> dict:
 
     sections = build_sections(pages, section_map, index_range)
     disclosures = unique_query_disclosures(appendix)
-    preds = predict_disclosures(disclosures, sections, knowledge, gri_kb,
-                                embed_model=get_embedder())
+    if method == "section_llm":
+        preds = verify_disclosures(disclosures, sections, knowledge, gri_kb, llm, model,
+                                   embed_model=get_embedder())
+        tag = f"RAG+LLM ({model})"
+    elif method == "section_lc":
+        preds = map_all_longcontext(disclosures, sections, llm, model)
+        tag = f"long-context ({model})"
+    else:
+        preds = predict_disclosures(disclosures, sections, knowledge, gri_kb,
+                                    embed_model=get_embedder())
+        tag = "hybrid BM25+embed"
 
     gt = load_ground_truth(appendix)
     metrics = evaluate(preds, gt)
 
     PRED_DIR.mkdir(parents=True, exist_ok=True)
-    (PRED_DIR / f"{year}_prediction.json").write_text(
-        json.dumps({"year": year, "predictions": preds, "metrics_section": metrics["section"]},
+    suffix = {"section_llm": "_llm", "section_lc": "_lc"}.get(method, "")
+    (PRED_DIR / f"{year}_prediction{suffix}.json").write_text(
+        json.dumps({"year": year, "method": tag, "predictions": preds,
+                    "metrics_section": metrics["section"]},
                    ensure_ascii=False, indent=2), encoding="utf-8")
 
     s, p = metrics["section"], metrics["page"]
-    print(f"[{year}] sections={len(sections)} disclosures={metrics['n_disclosures']}")
+    print(f"[{year}] {tag} | sections={len(sections)} disclosures={metrics['n_disclosures']}")
     print(f"   SECTION  P={s['precision']:.3f} R={s['recall']:.3f} F1={s['f1']:.3f}  (tp={s['tp']} fp={s['fp']} fn={s['fn']})")
     print(f"   PAGE±1   P={p['precision']:.3f} R={p['recall']:.3f} F1={p['f1']:.3f}")
     return metrics
 
 
 def main() -> None:
-    years = sys.argv[1:] or YEARS
+    args = sys.argv[1:]
+    years = [a for a in args if not a.startswith("--")] or YEARS
+
+    if "--longcontext" in args:
+        method = "section_lc"
+        llm, model = get_longcontext_client()
+        if llm is None:
+            print("ERROR: no long-context API key. Set GEMINI_API_KEY in .env")
+            return
+        print(f"Using long-context model: {model}\n")
+    elif "--llm" in args:
+        method = "section_llm"
+        llm, model = get_llm_client()
+        if llm is None:
+            print("ERROR: no LLM API key. Set DEEPSEEK_API_KEY (or LLM_API_KEY) in .env")
+            return
+        print(f"Using RAG LLM verifier: {model}\n")
+    else:
+        method, llm, model = "section", None, None
+
     all_f1 = []
     for y in years:
-        m = run_year(y)
+        m = run_year(y, method, llm, model)
         all_f1.append(m["section"]["f1"])
     if len(all_f1) > 1:
         print(f"\nMean section F1: {sum(all_f1)/len(all_f1):.3f}")

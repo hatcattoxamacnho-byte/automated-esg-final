@@ -1,5 +1,6 @@
 {
   "year": "2022",
+  "method": "hybrid BM25+embed",
   "predictions": [
     {
       "code": "2-1",
@@ -59,13 +60,13 @@
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
         "7.5 Sustainability Accounting Standards Board",
-        "7.1 About this Report"
+        "6.2 Risk Management"
       ],
       "pages": [
         178,
-        152
+        122
       ],
-      "score": 0.965
+      "score": 0.982
     },
     {
       "code": "2-6",
@@ -119,7 +120,7 @@
         118,
         122
       ],
-      "score": 0.984
+      "score": 0.987
     },
     {
       "code": "2-10",
@@ -164,26 +165,24 @@
       "title": "Delegation of responsibility for managing impacts",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "6.2 Risk Management",
-        "1.3 Stakeholder Engagement and"
+        "1.3 Stakeholder Engagement and",
+        "6.2 Risk Management"
       ],
       "pages": [
-        122,
-        20
+        20,
+        122
       ],
-      "score": 0.996
+      "score": 0.987
     },
     {
       "code": "2-14",
       "title": "Role of the highest governance body in sustainability reporting",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "6.2 Risk Management",
-        "6.1 Corporate"
+        "6.2 Risk Management"
       ],
       "pages": [
-        122,
-        118
+        122
       ],
       "score": 0.988
     },
@@ -223,7 +222,7 @@
         122,
         118
       ],
-      "score": 0.981
+      "score": 0.992
     },
     {
       "code": "2-18",
@@ -369,7 +368,7 @@
         122,
         140
       ],
-      "score": 0.972
+      "score": 0.998
     },
     {
       "code": "2-29",
@@ -423,7 +422,7 @@
         102,
         20
       ],
-      "score": 0.949
+      "score": 0.964
     },
     {
       "code": "3-3",
@@ -471,13 +470,13 @@
       "standard": "GRI 401: Employment 2016",
       "sections": [
         "4.1 Workplace Empowerment",
-        "7.2 ESG Performance Data"
+        "7.10 Summary of Subject Matter Assured"
       ],
       "pages": [
         76,
-        153
+        192
       ],
-      "score": 0.993
+      "score": 0.985
     },
     {
       "code": "401-2",
@@ -510,10 +509,12 @@
       "title": "Occupational health and safety management system",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "3.1 Health Promotion"
+        "3.1 Health Promotion",
+        "6.2 Risk Management"
       ],
       "pages": [
-        57
+        57,
+        122
       ],
       "score": 1.0
     },
@@ -522,24 +523,26 @@
       "title": "Hazard identification, risk assessment, and incident investigation",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "3.1 Health Promotion",
-        "6.2 Risk Management"
+        "6.2 Risk Management",
+        "3.1 Health Promotion"
       ],
       "pages": [
-        57,
-        122
+        122,
+        57
       ],
-      "score": 1.0
+      "score": 0.984
     },
     {
       "code": "403-3",
       "title": "Occupational health services",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "3.1 Health Promotion"
+        "3.1 Health Promotion",
+        "6.2 Risk Management"
       ],
       "pages": [
-        57
+        57,
+        122
       ],
       "score": 1.0
     },
@@ -548,24 +551,26 @@
       "title": "Worker participation, consultation, and communication on occupational health and safety",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "3.1 Health Promotion",
-        "6.2 Risk Management"
+        "6.2 Risk Management",
+        "3.1 Health Promotion"
       ],
       "pages": [
-        57,
-        122
+        122,
+        57
       ],
-      "score": 0.998
+      "score": 0.99
     },
     {
       "code": "403-5",
       "title": "Worker training on occupational health and safety",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "3.1 Health Promotion"
+        "3.1 Health Promotion",
+        "6.2 Risk Management"
       ],
       "pages": [
-        57
+        57,
+        122
       ],
       "score": 1.0
     },
@@ -574,10 +579,12 @@
       "title": "Promotion of worker health",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "3.1 Health Promotion"
+        "3.1 Health Promotion",
+        "1.3 Stakeholder Engagement and"
       ],
       "pages": [
-        57
+        57,
+        20
       ],
       "score": 1.0
     },
@@ -586,14 +593,14 @@
       "title": "Prevention and mitigation of occupational health and safety impacts directly linked by business relationships",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "3.1 Health Promotion",
-        "6.2 Risk Management"
+        "6.2 Risk Management",
+        "3.1 Health Promotion"
       ],
       "pages": [
-        57,
-        122
+        122,
+        57
       ],
-      "score": 0.987
+      "score": 0.992
     },
     {
       "code": "403-9",
@@ -612,42 +619,42 @@
       "title": "Average hours of training per year per employee",
       "standard": "GRI 404: Training and Education 2016",
       "sections": [
-        "4.1 Workplace Empowerment",
-        "7.2 ESG Performance Data"
+        "7.2 ESG Performance Data",
+        "4.1 Workplace Empowerment"
       ],
       "pages": [
-        76,
-        153
+        153,
+        76
       ],
-      "score": 0.947
+      "score": 0.954
     },
     {
       "code": "404-2",
       "title": "Programs for upgrading employee skills and transition assistance programs",
       "standard": "GRI 404: Training and Education 2016",
       "sections": [
-        "4.1 Workplace Empowerment",
-        "1.3 Stakeholder Engagement and"
+        "1.3 Stakeholder Engagement and",
+        "4.1 Workplace Empowerment"
       ],
       "pages": [
-        76,
-        20
+        20,
+        76
       ],
-      "score": 1.0
+      "score": 0.98
     },
     {
       "code": "404-3",
       "title": "Percentage of employees receiving regular performance and career development reviews",
       "standard": "GRI 404: Training and Education 2016",
       "sections": [
-        "4.1 Workplace Empowerment",
-        "4.2 Social Empowerment"
+        "4.2 Social Empowerment",
+        "4.1 Workplace Empowerment"
       ],
       "pages": [
-        76,
-        86
+        86,
+        76
       ],
-      "score": 1.0
+      "score": 0.978
     },
     {
       "code": "405-1",
@@ -661,7 +668,7 @@
         76,
         20
       ],
-      "score": 1.0
+      "score": 0.985
     },
     {
       "code": "405-2",
@@ -689,7 +696,7 @@
         122,
         57
       ],
-      "score": 0.967
+      "score": 0.978
     },
     {
       "code": "418-1",
@@ -703,15 +710,15 @@
         146,
         122
       ],
-      "score": 0.949
+      "score": 0.956
     }
   ],
   "metrics_section": {
-    "precision": 0.3793,
-    "recall": 0.5,
-    "f1": 0.4314,
-    "tp": 33,
-    "fp": 54,
-    "fn": 33
+    "precision": 0.3556,
+    "recall": 0.4848,
+    "f1": 0.4103,
+    "tp": 32,
+    "fp": 58,
+    "fn": 34
   }
 }

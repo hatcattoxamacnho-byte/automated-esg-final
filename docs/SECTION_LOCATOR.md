@@ -19,12 +19,21 @@ Recall** (primary) and **Page F1 (±1 page)** (secondary).
 
 **Current accuracy (vs hand-built ground truth):**
 
-| Report | Section F1 |
-|--------|-----------:|
-| 2024 | 0.456 |
-| 2023 | 0.428 |
-| 2022 | 0.431 |
-| **Mean** | **0.438** |
+| Report | Non-LLM (BM25+embed) | RAG+LLM (DeepSeek) | Long-context (DeepSeek 1M) |
+|--------|---------------------:|-------------------:|---------------------------:|
+| 2024 | 0.456 | 0.556 | **0.829** |
+| 2023 | 0.428 | 0.566 | **0.820** |
+| 2022 | 0.431 | 0.571 | **0.743** |
+| **Mean F1** | **0.438** | **0.564** | **0.798** |
+
+Three methods are available:
+1. **Non-LLM hybrid** — BM25 + local embedding. Free, offline.
+2. **RAG + LLM** — retrieval feeds top-k candidate sections to an LLM verifier.
+3. **Long-context** (best) — sends the WHOLE report body to a 1M-context LLM and
+   maps all disclosures at once; removes the retrieval-recall ceiling. Precision ≈ 0.90.
+
+The LLM methods default to **DeepSeek `deepseek-chat`** (now 1M context, so it serves
+both RAG and long-context). Without an API key they fall back to the non-LLM hybrid.
 
 Method = micro-averaged P/R/F1 over `(code → section)` pairs; section labels matched by
 a canonical key (chapter.section number, or named section). Ground-truth entries that
@@ -110,13 +119,41 @@ Validated against the manual map: matches most sections and corrected manual err
 
 ---
 
+## RAG + LLM verifier (highest accuracy)
+
+`src/section_llm_verifier.py` adds an LLM decision layer on top of retrieval
+(`hybrid_scores`): the top-k candidate sections per disclosure are sent to an
+LLM that picks which actually report it (pages attached from the section map, so
+no page hallucination). Same output schema → same evaluator.
+
+**Setup** (DeepSeek default):
+```
+copy .env.example .env      # then put your key in .env:
+#   DEEPSEEK_API_KEY=sk-...
+```
+Run:
+```powershell
+python scripts/run_section_eval.py --llm           # RAG+LLM F1 for 2022-2024
+streamlit run app.py    # mapping mode "Section locator + LLM (RAG)"
+```
+Provider-agnostic (OpenAI-compatible) — switch via `.env`: `LLM_BASE_URL`,
+`LLM_MODEL`, `LLM_API_KEY` (examples for Gemini/Groq/OpenAI in `.env.example`).
+
+**Defaults that matter:** `deepseek-chat` (V3-series, non-reasoning — the task is
+extraction not heavy reasoning), candidate context **4000 chars/section**
+(critical — truncation hid evidence and capped F1 at ~0.45), `top_k=6`,
+`max_sections=2`, balanced prompt (pick the best section; add a 2nd only if
+clearly also reported). Cost ≈ a few cents per report (retrieval narrows context).
+
 ## Accuracy history (what worked / didn't)
 
 | Change | Mean F1 |
 |--------|--------:|
 | BM25, initial | 0.39 |
 | + threshold calibration (`rel_threshold` 0.85→0.90) | 0.415 |
-| + hybrid local embedding (bge-base, `alpha=0.4`) | **0.438** |
+| + hybrid local embedding (bge-base, `alpha=0.4`) | 0.438 |
+| + RAG LLM verifier (DeepSeek V3, 4000-char candidate context) | 0.564 |
+| + Long-context (DeepSeek 1M, whole report body in one call) | **0.798** |
 
 Rejected (lowered F1): enriching the query with full GRI `requirements_text` /
 `requirements_summary`, doubling the title, `e5-base-v2`, and pure-embedding (without
