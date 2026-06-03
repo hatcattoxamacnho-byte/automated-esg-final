@@ -437,6 +437,7 @@ elif st.session_state.page == "processing":
                                            f"(vs {year} ground truth, {label})", state="complete")
                         stats = {"mode": "section", "pages_in_pdf": len(pages),
                                  "year": year, "section_eval": ev}
+                        preds_for_excel = ev.get("predictions", [])
                     else:
                         # Custom upload: no ground truth → predictions only, no F1.
                         with st.status(f"Building section map + locating GRI disclosures ({label})…",
@@ -448,6 +449,37 @@ elif st.session_state.page == "processing":
                         stats = {"mode": "section", "pages_in_pdf": len(pages),
                                  "section_eval": None, "predictions": res["predictions"],
                                  "n_sections": res["n_sections"]}
+                        preds_for_excel = res["predictions"]
+
+                    # Fill 2021 Excel template with section predictions
+                    with st.status("Filling 2021 Excel template…", expanded=True) as s:
+                        from src.excel_writer_2021 import fill_template_2021
+                        from src.mapper import MappingResult as _MR
+                        template_2021 = ROOT / "gri-content-index-template-2021-download.xlsx"
+                        output_xlsx_2021 = output_dir / f"gri-content-index-2021-filled_{timestamp}.xlsx"
+                        if template_2021.exists() and preds_for_excel:
+                            _mappings = [
+                                _MR(
+                                    code=p["code"],
+                                    title=p.get("title", ""),
+                                    standard=p.get("standard"),
+                                    found=bool(p.get("pages")),
+                                    pages=p.get("pages", []),
+                                    score=p.get("score", 0.0),
+                                    evidence_snippet=", ".join(p.get("sections", [])),
+                                    method="section",
+                                )
+                                for p in preds_for_excel
+                            ]
+                            fill_template_2021(
+                                template_2021, output_xlsx_2021, _mappings,
+                                org_name=org["name"],
+                                reporting_period=org["reporting_period"],
+                            )
+                            stats["output_2021"] = str(output_xlsx_2021)
+                            s.update(label="2021 Excel ready", state="complete")
+                        else:
+                            s.update(label="2021 template not found — skipped", state="error")
 
                 else:
                     # ── EXISTING method (unchanged): GRI KB / LLM keyword mapping ──
@@ -481,6 +513,7 @@ elif st.session_state.page == "processing":
                         )
 
                     with st.status("Generating Excel output…", expanded=True) as s:
+                        from src.excel_writer_2021 import fill_template_2021
                         write_mapping_report(mappings, output_csv)
                         stats = fill_template(
                             template_path, output_xlsx, mappings,
@@ -488,6 +521,16 @@ elif st.session_state.page == "processing":
                             org_name=org["name"],
                             reporting_period=org["reporting_period"],
                         )
+                        # Also fill the 2021 template
+                        template_2021 = ROOT / "gri-content-index-template-2021-download.xlsx"
+                        output_xlsx_2021 = output_dir / f"gri-content-index-2021-filled_{timestamp}.xlsx"
+                        if template_2021.exists():
+                            fill_template_2021(
+                                template_2021, output_xlsx_2021, mappings,
+                                org_name=org["name"],
+                                reporting_period=org["reporting_period"],
+                            )
+                            stats["output_2021"] = str(output_xlsx_2021)
                         stats["mode"]               = "keyword"
                         stats["mapping_report"]     = str(output_csv)
                         stats["pages_in_pdf"]       = len(pages)
@@ -560,6 +603,15 @@ elif st.session_state.page == "results":
                     unsafe_allow_html=True,
                 )
                 st.markdown('<hr class="divider">', unsafe_allow_html=True)
+                _out2021 = stats.get("output_2021")
+                if _out2021 and Path(_out2021).exists():
+                    st.download_button(
+                        "⬇ GRI Content Index 2021 (Excel)",
+                        data=Path(_out2021).read_bytes(),
+                        file_name=Path(_out2021).name,
+                        mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        use_container_width=True,
+                    )
                 st.download_button(
                     "⬇ Predictions (JSON)",
                     data=json.dumps(preds, ensure_ascii=False, indent=2),
@@ -618,6 +670,15 @@ elif st.session_state.page == "results":
             )
 
             st.markdown('<hr class="divider">', unsafe_allow_html=True)
+            _out2021 = stats.get("output_2021")
+            if _out2021 and Path(_out2021).exists():
+                st.download_button(
+                    "⬇ GRI Content Index 2021 (Excel)",
+                    data=Path(_out2021).read_bytes(),
+                    file_name=Path(_out2021).name,
+                    mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    use_container_width=True,
+                )
             st.download_button(
                 "⬇ Evaluation detail (JSON)",
                 data=json.dumps(ev, ensure_ascii=False, indent=2),
@@ -704,6 +765,17 @@ elif st.session_state.page == "results":
                 mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
                 use_container_width=True,
             )
+            out_xlsx_2021_str = stats.get("output_2021")
+            if out_xlsx_2021_str:
+                out_xlsx_2021 = Path(out_xlsx_2021_str)
+                if out_xlsx_2021.exists():
+                    st.download_button(
+                        "⬇ GRI Content Index 2021 Template (Excel)",
+                        data=out_xlsx_2021.read_bytes(),
+                        file_name=out_xlsx_2021.name,
+                        mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                        use_container_width=True,
+                    )
             st.download_button(
                 "⬇ Mapping audit (CSV)",
                 data=out_csv.read_bytes(),
