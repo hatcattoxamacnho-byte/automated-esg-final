@@ -68,6 +68,27 @@ Long-context DeepSeek lintas rezim (mean F1):
 Tuning yang membuka recall (precision masih lega di ~0,9): prompt inklusif
 multi-section, `max_sections=6`, konteks per-section 25K karakter.
 
+### Uji integritas: PDF yang dibersihkan secara fisik
+
+Angka jujur 0,72 bergantung pada `strip_gri_tags` (membuang anotasi inline saat
+ekstraksi) dan `index_range` (mengecualikan halaman GRI-index). Untuk membuktikan
+ini sahih (bukan kebocoran sisa), `scripts/clean_reports.py` membuat salinan di
+`data/reports_clean/` yang kunci-jawabannya **dihapus fisik dari PDF**: tag
+`GRI <kode>` inline di-true-redact, dan halaman GRI Content Index dihapus
+(auto-deteksi anchor+grow; cocok persis dengan rentang index ground-truth untuk
+2022–2024). Menjalankan ulang DeepSeek long-context pada PDF bersih itu
+(`scripts/run_clean_eval.py`, yang me-remap start-page section ke layout baru):
+
+| Tahun | F1 (PDF bersih) | P | R |
+|-------|----------------:|--:|--:|
+| 2024 | 0,706 | 0,667 | 0,750 |
+| 2023 | 0,700 | 0,667 | 0,737 |
+| 2022 | 0,702 | 0,708 | 0,697 |
+| **Mean** | **0,703** | | |
+
+**0,703 ≈ headline 0,72** (dalam variasi run ±0,04), mengonfirmasi skornya berasal
+dari pemahaman konten, bukan sisa teks kunci-jawaban.
+
 ---
 
 ## 4. Perbandingan antar-provider long-context (biaya + akurasi)

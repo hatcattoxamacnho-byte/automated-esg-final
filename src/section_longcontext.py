@@ -110,14 +110,19 @@ def _complete(client, model: str, messages: list[dict], provider: str = "deepsee
     elif provider == "openai":
         base = dict(model=model, max_completion_tokens=16384, messages=messages)
         classic = dict(model=model, temperature=0, max_tokens=16384, messages=messages)
-        attempts = [
-            # 'low' is accepted by every gpt-5 variant; 'minimal' only by gpt-5/gpt-5-mini
-            # (gpt-5.4-* reject it), so try 'low' first to avoid a wasted 400 per batch.
-            {**base, "reasoning_effort": "low", "response_format": {"type": "json_object"}},
-            {**base, "reasoning_effort": "minimal", "response_format": {"type": "json_object"}},
-            {**base, "response_format": {"type": "json_object"}},
+        jr = {"type": "json_object"}
+        # Configurable reasoning depth via OPENAI_REASONING_EFFORT
+        # (low | medium | high | minimal | none). Default 'low'. Note: gpt-5.4-*
+        # reject 'minimal', so we fall back to other values if the chosen one 400s.
+        effort = (os.getenv("OPENAI_REASONING_EFFORT") or "low").strip().lower()
+        attempts = [{**base, "reasoning_effort": effort, "response_format": jr}]
+        for e in ("low", "minimal"):  # fallbacks accepted by most gpt-5 variants
+            if e != effort:
+                attempts.append({**base, "reasoning_effort": e, "response_format": jr})
+        attempts += [
+            {**base, "response_format": jr},
             base,
-            {**classic, "response_format": {"type": "json_object"}},  # non-reasoning models
+            {**classic, "response_format": jr},  # non-reasoning models
             classic,
         ]
     else:  # deepseek / generic

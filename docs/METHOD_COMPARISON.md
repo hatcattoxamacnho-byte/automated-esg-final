@@ -66,6 +66,28 @@ Long-context DeepSeek across regimes (mean F1):
 Tuning that unlocked recall (precision had headroom at ~0.9): inclusive
 multi-section prompt, `max_sections=6`, per-section context 25K chars.
 
+### Integrity check: physically-cleaned PDFs
+
+The honest 0.72 relies on `strip_gri_tags` removing the inline annotations at
+extraction time and `index_range` excluding the GRI-index pages. To prove this is
+faithful (not residual leakage), `scripts/clean_reports.py` produces copies in
+`data/reports_clean/` where the cheat-key is **physically removed from the PDF**:
+inline `GRI <codes>` tags true-redacted, and the GRI Content Index appendix pages
+deleted (auto-detected, anchor+grow; matches the ground-truth index ranges
+exactly for 2022–2024). Re-running DeepSeek long-context on those clean PDFs
+(`scripts/run_clean_eval.py`, which remaps section start-pages to the deleted
+layout):
+
+| Year | F1 (clean PDF) | P | R |
+|------|---------------:|--:|--:|
+| 2024 | 0.706 | 0.667 | 0.750 |
+| 2023 | 0.700 | 0.667 | 0.737 |
+| 2022 | 0.702 | 0.708 | 0.697 |
+| **Mean** | **0.703** | | |
+
+**0.703 ≈ the 0.72 headline** (within run-to-run ±0.04), confirming the score
+comes from content understanding, not leftover answer-key text.
+
 ---
 
 ## 4. Long-context provider comparison (cost + accuracy)
