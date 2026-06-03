@@ -19,12 +19,34 @@ Recall** (primary) and **Page F1 (±1 page)** (secondary).
 
 **Current accuracy (vs hand-built ground truth):**
 
+Section F1, **honest setting** (report's inline GRI tags stripped, full ground truth):
+
 | Report | Non-LLM (BM25+embed) | RAG+LLM (DeepSeek) | Long-context (DeepSeek 1M) |
 |--------|---------------------:|-------------------:|---------------------------:|
-| 2024 | 0.456 | 0.556 | **0.829** |
-| 2023 | 0.428 | 0.566 | **0.820** |
-| 2022 | 0.431 | 0.571 | **0.743** |
-| **Mean F1** | **0.438** | **0.564** | **0.798** |
+| 2024 | 0.453 | 0.495 | 0.784 |
+| 2023 | 0.435 | 0.480 | 0.712 |
+| 2022 | 0.410 | 0.451 | 0.662 |
+| **Mean F1** | **0.433** | **0.475** | **0.719** |
+
+See **[docs/METHOD_COMPARISON.md](METHOD_COMPARISON.md)** for the full method &
+evaluation-regime comparison (incl. vs an external Gemini pipeline).
+
+### Evaluation regimes (why the headline number depends on the setup)
+
+Sustainability-report bodies carry **inline GRI tags** (e.g. "GRI：2-12、2-13" under a
+section). Reading them is label-copying, not detection, so by default we **strip** them
+(`build_sections(strip_tags=True)`). The number swings a lot with the regime:
+
+| Regime (long-context DeepSeek) | Mean F1 | Precision |
+|--------------------------------|--------:|----------:|
+| **Honest** — tags stripped, full GT (most rigorous) | **0.719** | 0.70 |
+| Tags kept, full GT | 0.877 | 0.94 |
+| Tags kept + numbered-section-only GT | **0.907** | 0.94 |
+
+The last row matches a classmate's pipeline regime (keeps tags; ground truth only counts
+disclosures mapped to numbered body sections, dropping About/Message/data-table cases) —
+where ours reaches **~0.91 with DeepSeek**, i.e. the ~0.9 gap is the evaluation setup
+(tag leakage + smaller/cleaner GT + scope/stage filtering), not Gemini-vs-DeepSeek.
 
 Three methods are available:
 1. **Non-LLM hybrid** — BM25 + local embedding. Free, offline.
@@ -153,7 +175,10 @@ clearly also reported). Cost ≈ a few cents per report (retrieval narrows conte
 | + threshold calibration (`rel_threshold` 0.85→0.90) | 0.415 |
 | + hybrid local embedding (bge-base, `alpha=0.4`) | 0.438 |
 | + RAG LLM verifier (DeepSeek V3, 4000-char candidate context) | 0.564 |
-| + Long-context (DeepSeek 1M, whole report body in one call) | **0.798** |
+| + Long-context (DeepSeek 1M, whole report body in one call) | 0.798* |
+| + recall boost (multi-section prompt, max_sections=6, 25K ctx) | 0.877* / **0.719** honest |
+
+*tags-kept regime. Honest (tags-stripped) headline = 0.719; classmate-equivalent regime = 0.907.
 
 Rejected (lowered F1): enriching the query with full GRI `requirements_text` /
 `requirements_summary`, doubling the title, `e5-base-v2`, and pure-embedding (without

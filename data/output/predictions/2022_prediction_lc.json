@@ -1,6 +1,6 @@
 {
   "year": "2022",
-  "method": "long-context (deepseek-chat)",
+  "method": "long-context (deepseek-chat, deepseek)",
   "predictions": [
     {
       "code": "2-1",
@@ -19,9 +19,11 @@
       "title": "Entities included in the organization's sustainability reporting",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
+        "About Cathay Fhc",
         "7.1 About this Report"
       ],
       "pages": [
+        4,
         152
       ],
       "score": 1.0
@@ -42,9 +44,13 @@
       "code": "2-4",
       "title": "Restatements of information",
       "standard": "GRI 2: General Disclosures 2021",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "7.1 About this Report"
+      ],
+      "pages": [
+        152
+      ],
+      "score": 1.0
     },
     {
       "code": "2-5",
@@ -77,12 +83,12 @@
       "title": "Employees",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "About Cathay Fhc",
-        "4.1 Workplace Empowerment"
+        "4.1 Workplace Empowerment",
+        "7.2 ESG Performance Data"
       ],
       "pages": [
-        4,
-        76
+        76,
+        153
       ],
       "score": 1.0
     },
@@ -103,10 +109,12 @@
       "title": "Governance structure and composition",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "6.1 Corporate"
+        "6.1 Corporate",
+        "6.2 Risk Management"
       ],
       "pages": [
-        118
+        118,
+        122
       ],
       "score": 1.0
     },
@@ -140,11 +148,13 @@
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
         "1.1 Sustainable Governance & Management",
-        "6.1 Corporate"
+        "6.1 Corporate",
+        "6.2 Risk Management"
       ],
       "pages": [
         10,
-        118
+        118,
+        122
       ],
       "score": 1.0
     },
@@ -153,10 +163,12 @@
       "title": "Delegation of responsibility for managing impacts",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "1.1 Sustainable Governance & Management"
+        "1.1 Sustainable Governance & Management",
+        "6.2 Risk Management"
       ],
       "pages": [
-        10
+        10,
+        122
       ],
       "score": 1.0
     },
@@ -165,10 +177,12 @@
       "title": "Role of the highest governance body in sustainability reporting",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "1.1 Sustainable Governance & Management"
+        "1.1 Sustainable Governance & Management",
+        "7.1 About this Report"
       ],
       "pages": [
-        10
+        10,
+        152
       ],
       "score": 1.0
     },
@@ -248,19 +262,25 @@
       "code": "2-21",
       "title": "Annual total compensation ratio",
       "standard": "GRI 2: General Disclosures 2021",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "6.1 Corporate"
+      ],
+      "pages": [
+        118
+      ],
+      "score": 1.0
     },
     {
       "code": "2-22",
       "title": "Statement on sustainable development strategy",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "Message From The Chairman"
+        "Message From The Chairman",
+        "1.2 Focus Areas & Blueprint"
       ],
       "pages": [
-        3
+        3,
+        12
       ],
       "score": 1.0
     },
@@ -270,10 +290,12 @@
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
         "1.1 Sustainable Governance & Management",
+        "4.1 Workplace Empowerment",
         "6.3 Ethical Corporate Management"
       ],
       "pages": [
         10,
+        76,
         140
       ],
       "score": 1.0
@@ -284,10 +306,12 @@
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
         "1.1 Sustainable Governance & Management",
+        "4.1 Workplace Empowerment",
         "6.3 Ethical Corporate Management"
       ],
       "pages": [
         10,
+        76,
         140
       ],
       "score": 1.0
@@ -297,9 +321,11 @@
       "title": "Processes to remediate negative impacts",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
+        "6.3 Ethical Corporate Management",
         "6.5 Service Quality & Customer Rights"
       ],
       "pages": [
+        140,
         146
       ],
       "score": 1.0
@@ -309,10 +335,12 @@
       "title": "Mechanisms for seeking advice and raising concerns",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "6.3 Ethical Corporate Management"
+        "6.3 Ethical Corporate Management",
+        "6.5 Service Quality & Customer Rights"
       ],
       "pages": [
-        140
+        140,
+        146
       ],
       "score": 1.0
     },
@@ -321,9 +349,11 @@
       "title": "Compliance with laws and regulations",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
+        "About Cathay Fhc",
         "6.3 Ethical Corporate Management"
       ],
       "pages": [
+        4,
         140
       ],
       "score": 1.0
@@ -426,9 +456,13 @@
       "code": "401-1",
       "title": "New employee hires and employee turnover",
       "standard": "GRI 401: Employment 2016",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "7.2 ESG Performance Data"
+      ],
+      "pages": [
+        153
+      ],
+      "score": 1.0
     },
     {
       "code": "401-2",
@@ -459,10 +493,10 @@
       "title": "Occupational health and safety management system",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "4.1 Workplace Empowerment"
+        "3.1 Health Promotion"
       ],
       "pages": [
-        76
+        57
       ],
       "score": 1.0
     },
@@ -471,10 +505,10 @@
       "title": "Hazard identification, risk assessment, and incident investigation",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "4.1 Workplace Empowerment"
+        "3.1 Health Promotion"
       ],
       "pages": [
-        76
+        57
       ],
       "score": 1.0
     },
@@ -483,10 +517,10 @@
       "title": "Occupational health services",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "4.1 Workplace Empowerment"
+        "3.1 Health Promotion"
       ],
       "pages": [
-        76
+        57
       ],
       "score": 1.0
     },
@@ -495,10 +529,10 @@
       "title": "Worker participation, consultation, and communication on occupational health and safety",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "4.1 Workplace Empowerment"
+        "3.1 Health Promotion"
       ],
       "pages": [
-        76
+        57
       ],
       "score": 1.0
     },
@@ -507,10 +541,10 @@
       "title": "Worker training on occupational health and safety",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "4.1 Workplace Empowerment"
+        "3.1 Health Promotion"
       ],
       "pages": [
-        76
+        57
       ],
       "score": 1.0
     },
@@ -519,10 +553,10 @@
       "title": "Promotion of worker health",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "4.1 Workplace Empowerment"
+        "3.1 Health Promotion"
       ],
       "pages": [
-        76
+        57
       ],
       "score": 1.0
     },
@@ -531,10 +565,10 @@
       "title": "Prevention and mitigation of occupational health and safety impacts directly linked by business relationships",
       "standard": "GRI 403: Occupational Health and Safety 2018",
       "sections": [
-        "4.1 Workplace Empowerment"
+        "3.1 Health Promotion"
       ],
       "pages": [
-        76
+        57
       ],
       "score": 1.0
     },
@@ -542,17 +576,25 @@
       "code": "403-9",
       "title": "Work-related injuries",
       "standard": "GRI 403: Occupational Health and Safety 2018",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "7.2 ESG Performance Data"
+      ],
+      "pages": [
+        153
+      ],
+      "score": 1.0
     },
     {
       "code": "404-1",
       "title": "Average hours of training per year per employee",
       "standard": "GRI 404: Training and Education 2016",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "7.2 ESG Performance Data"
+      ],
+      "pages": [
+        153
+      ],
+      "score": 1.0
     },
     {
       "code": "404-2",
@@ -570,9 +612,13 @@
       "code": "404-3",
       "title": "Percentage of employees receiving regular performance and career development reviews",
       "standard": "GRI 404: Training and Education 2016",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        76
+      ],
+      "score": 1.0
     },
     {
       "code": "405-1",
@@ -580,11 +626,13 @@
       "standard": "GRI 405: Diversity and Equal Opportunity 2016",
       "sections": [
         "4.1 Workplace Empowerment",
-        "6.1 Corporate"
+        "6.1 Corporate",
+        "7.2 ESG Performance Data"
       ],
       "pages": [
         76,
-        118
+        118,
+        153
       ],
       "score": 1.0
     },
@@ -593,10 +641,10 @@
       "title": "Ratio of basic salary and remuneration of women to men",
       "standard": "GRI 405: Diversity and Equal Opportunity 2016",
       "sections": [
-        "4.1 Workplace Empowerment"
+        "7.2 ESG Performance Data"
       ],
       "pages": [
-        76
+        153
       ],
       "score": 1.0
     },
@@ -613,20 +661,22 @@
       "title": "Substantiated complaints concerning breaches of customer privacy and losses of customer data",
       "standard": "GRI 418: Customer Privacy 2016",
       "sections": [
+        "6.5 Service Quality & Customer Rights",
         "7.3 PRI/PRB/PSI Implementation Status"
       ],
       "pages": [
+        146,
         167
       ],
       "score": 1.0
     }
   ],
   "metrics_section": {
-    "precision": 0.6346,
-    "recall": 0.5,
-    "f1": 0.5593,
-    "tp": 33,
-    "fp": 19,
-    "fn": 33
+    "precision": 0.662,
+    "recall": 0.7121,
+    "f1": 0.6861,
+    "tp": 47,
+    "fp": 24,
+    "fn": 19
   }
 }

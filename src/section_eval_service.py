@@ -16,18 +16,40 @@ from src.section_llm_verifier import get_llm_client, verify_disclosures
 from src.section_longcontext import get_longcontext_client, map_all_longcontext
 
 
+import os
+
+
+def llm_key_status(method: str) -> tuple[bool, str, str]:
+    """(key_present, provider_label, env_var_name) for an LLM method.
+    Placeholder values (e.g. 'your-...-here') count as missing."""
+    from src.section_longcontext import _real_key
+    if method == "section_lc_gemini":
+        return _real_key(os.getenv("GEMINI_API_KEY")), "Gemini", "GEMINI_API_KEY"
+    if method == "section_lc_openai":
+        return (_real_key(os.getenv("OPENAI_API_KEY")) or _real_key(os.getenv("LLM_API_KEY")),
+                "OpenAI", "OPENAI_API_KEY")
+    if method in ("section_llm", "section_lc_deepseek"):
+        return (_real_key(os.getenv("DEEPSEEK_API_KEY")) or _real_key(os.getenv("LLM_API_KEY")),
+                "DeepSeek", "DEEPSEEK_API_KEY")
+    return True, "", ""
+
+
 def _locate(disclosures, sections, knowledge, gri_kb, method):
-    """method: 'section' (hybrid), 'section_llm' (RAG+LLM), 'section_lc' (long-context).
-    Each LLM path falls back to the hybrid predictor if no API key is set."""
+    """method: 'section' (hybrid), 'section_llm' (RAG+DeepSeek),
+    'section_lc_deepseek' / 'section_lc_gemini' / 'section_lc_openai'
+    (long-context). LLM paths fall
+    back to the hybrid predictor only as a safety net (the web app blocks them
+    earlier with an explicit error when the key is missing)."""
     if method == "section_llm":
         client, model = get_llm_client()
         if client is not None:
             return verify_disclosures(disclosures, sections, knowledge, gri_kb,
                                       client, model, embed_model=get_embedder())
-    elif method == "section_lc":
-        client, model = get_longcontext_client()
+    elif method in ("section_lc_deepseek", "section_lc_gemini", "section_lc_openai"):
+        provider = {"section_lc_gemini": "gemini", "section_lc_openai": "openai"}.get(method, "deepseek")
+        client, model = get_longcontext_client(provider)
         if client is not None:
-            return map_all_longcontext(disclosures, sections, client, model)
+            return map_all_longcontext(disclosures, sections, client, model, provider=provider)
     return predict_disclosures(disclosures, sections, knowledge, gri_kb,
                                embed_model=get_embedder())
 

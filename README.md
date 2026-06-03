@@ -82,7 +82,9 @@ Final Projec/
 
 | Doc | Content |
 |-----|---------|
-| [docs/SECTION_LOCATOR.md](docs/SECTION_LOCATOR.md) | **Non-LLM section locator + F1 evaluation** (2nd method, BM25 + local embedding) |
+| [docs/SECTION_LOCATOR.md](docs/SECTION_LOCATOR.md) | **Section locator** — BM25 + embedding, RAG+LLM, and long-context methods + F1 |
+| [docs/METHOD_COMPARISON.md](docs/METHOD_COMPARISON.md) | **Method & evaluation-regime comparison** (incl. vs external Gemini pipeline) |
+| [docs/METHOD_COMPARISON_ID.md](docs/METHOD_COMPARISON_ID.md) | Versi Bahasa Indonesia dari perbandingan metode & evaluasi |
 | [docs/PROPOSAL.md](docs/PROPOSAL.md) | Full project proposal |
 | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Technical design |
 | [docs/GRI_TEMPLATE_ANALYSIS.md](docs/GRI_TEMPLATE_ANALYSIS.md) | Excel columns & mapping |

@@ -24,7 +24,15 @@ from src.excel_writer import fill_template, write_mapping_report
 from src.pdf_extractor import extract_pages
 from src.mapper import map_all
 from src.pipeline import ensure_gri_standards_kb, load_disclosures, load_settings
-from src.section_eval_service import detect_year, evaluate_report, predict_report
+from src.section_eval_service import detect_year, evaluate_report, llm_key_status, predict_report
+
+_SECTION_METHOD_LABELS = {
+    "section": "BM25 + embedding (non-LLM)",
+    "section_llm": "RAG + LLM (DeepSeek)",
+    "section_lc_deepseek": "Long-context (DeepSeek)",
+    "section_lc_gemini": "Long-context (Gemini)",
+    "section_lc_openai": "Long-context (OpenAI)",
+}
 
 st.set_page_config(
     page_title="ESG GRI Automation",
@@ -263,8 +271,11 @@ if st.session_state.page == "upload":
                 mode = st.radio(
                     "Mapping mode",
                     ["GRI KB + Keywords", "LLM + GRI KB (needs API key)",
-                     "Section locator", "Section locator + LLM (RAG)",
-                     "Section locator + Long-context (Gemini)"],
+                     "Section locator",
+                     "Section locator + RAG (DeepSeek)",
+                     "Section locator + Long-context (DeepSeek)",
+                     "Section locator + Long-context (Gemini)",
+                     "Section locator + Long-context (OpenAI)"],
                     horizontal=True,
                 )
                 if mode.startswith("Section"):
@@ -289,9 +300,13 @@ if st.session_state.page == "upload":
 
             def _method_of(m: str) -> str:
                 if m.startswith("Section"):
-                    if "Long-context" in m or "Gemini" in m:
-                        return "section_lc"
-                    if "LLM" in m or "RAG" in m:
+                    if "Long-context" in m:
+                        if "Gemini" in m:
+                            return "section_lc_gemini"
+                        if "OpenAI" in m:
+                            return "section_lc_openai"
+                        return "section_lc_deepseek"
+                    if "RAG" in m or "LLM" in m:
                         return "section_llm"
                     return "section"
                 return "llm" if m.startswith("LLM") else "keyword"
@@ -328,8 +343,8 @@ if st.session_state.page == "upload":
                 unsafe_allow_html=True,
             )
             sample_method = _method_of(mode) if mode.startswith("Section") else "section"
-            st.caption(f"Samples run with: **{sample_method.replace('_', '+').upper()}** "
-                       "(matches the selected mapping mode if it's a Section locator).")
+            st.caption(f"Samples run with: **{_SECTION_METHOD_LABELS.get(sample_method, sample_method)}** "
+                       "(matches the selected Section-locator mode).")
             sc = st.columns(3)
             for col, yr in zip(sc, ["2022", "2023", "2024"]):
                 if col.button(f"{yr} Cathay report", key=f"sample_{yr}",
@@ -391,16 +406,27 @@ elif st.session_state.page == "processing":
                 st.session_state.submitting      = False
                 st.rerun()
 
+            # LLM modes require an API key — show an explicit error instead of
+            # silently falling back to the non-LLM method.
+            _key_ok, _prov, _env = llm_key_status(method)
+            if not _key_ok:
+                st.error(f"🔑 {_prov} API key not found. Add **{_env}** to your "
+                         f"`.env` file (see `.env.example`), then process again.")
+                if st.button("← Back to upload", use_container_width=True):
+                    st.session_state.page            = "upload"
+                    st.session_state.pipeline_params = None
+                    st.session_state.submitting      = False
+                    st.rerun()
+                st.stop()
+
             try:
                 with st.status("Extracting text from PDF…", expanded=True) as s:
                     pages = extract_pages(pdf_path)
                     s.update(label=f"PDF extracted — {len(pages)} pages", state="complete")
 
-                if method in ("section", "section_llm", "section_lc"):
-                    # ── Section locator: hybrid (non-LLM) / RAG+LLM / long-context ──
-                    label = {"section": "BM25 + embedding",
-                             "section_llm": "RAG + LLM (DeepSeek)",
-                             "section_lc": "Long-context (Gemini)"}[method]
+                if method in ("section", "section_llm", "section_lc_deepseek", "section_lc_gemini", "section_lc_openai"):
+                    # ── Section locator: hybrid / RAG+LLM / long-context (DeepSeek|Gemini) ──
+                    label = _SECTION_METHOD_LABELS[method]
                     if params.get("is_sample"):
                         # Sample report: ground truth exists → compute F1.
                         year = detect_year(st.session_state.pdf_name)

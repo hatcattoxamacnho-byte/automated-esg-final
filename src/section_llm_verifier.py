@@ -31,8 +31,9 @@ _SYS = (
 
 def get_llm_client():
     """Return (client, model) or (None, None) if no API key is configured."""
+    from src.section_longcontext import _real_key
     key = os.getenv("LLM_API_KEY") or os.getenv("DEEPSEEK_API_KEY")
-    if not key:
+    if not _real_key(key):
         return None, None
     base = os.getenv("LLM_BASE_URL", "https://api.deepseek.com")
     model = os.getenv("LLM_MODEL", "deepseek-chat")

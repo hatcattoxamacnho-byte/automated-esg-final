@@ -4,7 +4,9 @@
     python scripts/run_section_eval.py               # hybrid BM25+embedding (non-LLM)
     python scripts/run_section_eval.py 2024
     python scripts/run_section_eval.py --llm         # RAG: retrieval + LLM verifier (DeepSeek)
-    python scripts/run_section_eval.py --longcontext # whole-report long-context (Gemini)
+    python scripts/run_section_eval.py --longcontext            # whole-report long-context (DeepSeek)
+    python scripts/run_section_eval.py --longcontext --gemini   # long-context via Gemini
+    python scripts/run_section_eval.py --longcontext --openai   # long-context via OpenAI
 """
 from __future__ import annotations
 
@@ -46,7 +48,8 @@ def unique_query_disclosures(appendix_path: Path) -> list[dict]:
     return out
 
 
-def run_year(year: str, method: str = "section", llm=None, model=None) -> dict:
+def run_year(year: str, method: str = "section", llm=None, model=None,
+             provider: str = "deepseek") -> dict:
     pdf = ROOT / "data" / "reports" / f"{year}_Cathay_ESG_Report.pdf"
     appendix = GT_DIR / f"{year}_appendix.json"
     pages = extract_pages(pdf)
@@ -65,8 +68,8 @@ def run_year(year: str, method: str = "section", llm=None, model=None) -> dict:
                                    embed_model=get_embedder())
         tag = f"RAG+LLM ({model})"
     elif method == "section_lc":
-        preds = map_all_longcontext(disclosures, sections, llm, model)
-        tag = f"long-context ({model})"
+        preds = map_all_longcontext(disclosures, sections, llm, model, provider=provider)
+        tag = f"long-context ({model}, {provider})"
     else:
         preds = predict_disclosures(disclosures, sections, knowledge, gri_kb,
                                     embed_model=get_embedder())
@@ -93,13 +96,19 @@ def main() -> None:
     args = sys.argv[1:]
     years = [a for a in args if not a.startswith("--")] or YEARS
 
+    provider = "deepseek"
     if "--longcontext" in args:
         method = "section_lc"
-        llm, model = get_longcontext_client()
+        if "--gemini" in args:
+            provider = "gemini"
+        elif "--openai" in args:
+            provider = "openai"
+        llm, model = get_longcontext_client(provider)
         if llm is None:
-            print("ERROR: no long-context API key. Set GEMINI_API_KEY in .env")
+            env = {"gemini": "GEMINI_API_KEY", "openai": "OPENAI_API_KEY"}.get(provider, "DEEPSEEK_API_KEY")
+            print(f"ERROR: no {provider} API key. Set {env} in .env")
             return
-        print(f"Using long-context model: {model}\n")
+        print(f"Using long-context model: {model} ({provider})\n")
     elif "--llm" in args:
         method = "section_llm"
         llm, model = get_llm_client()
@@ -112,7 +121,7 @@ def main() -> None:
 
     all_f1 = []
     for y in years:
-        m = run_year(y, method, llm, model)
+        m = run_year(y, method, llm, model, provider)
         all_f1.append(m["section"]["f1"])
     if len(all_f1) > 1:
         print(f"\nMean section F1: {sum(all_f1)/len(all_f1):.3f}")

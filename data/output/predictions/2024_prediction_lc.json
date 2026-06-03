@@ -1,6 +1,6 @@
 {
   "year": "2024",
-  "method": "long-context (deepseek-chat)",
+  "method": "long-context (deepseek-chat, deepseek)",
   "predictions": [
     {
       "code": "2-1",
@@ -19,9 +19,11 @@
       "title": "Entities included in the organization's sustainability reporting",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
+        "About Cathay Fhc",
         "7.1 About this Report"
       ],
       "pages": [
+        9,
         193
       ],
       "score": 1.0
@@ -69,10 +71,12 @@
       "title": "Activities, value chain and other business relationships",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "About Cathay Fhc"
+        "About Cathay Fhc",
+        "1.3 Stakeholder Engagement"
       ],
       "pages": [
-        9
+        9,
+        22
       ],
       "score": 1.0
     },
@@ -81,10 +85,14 @@
       "title": "Employees",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "4.1 Workplace Empowerment"
+        "About Cathay Fhc",
+        "4.1 Workplace Empowerment",
+        "7.2 ESG Performance Data"
       ],
       "pages": [
-        101
+        9,
+        101,
+        195
       ],
       "score": 1.0
     },
@@ -92,18 +100,24 @@
       "code": "2-8",
       "title": "Workers who are not employees",
       "standard": "GRI 2: General Disclosures 2021",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "7.2 ESG Performance Data"
+      ],
+      "pages": [
+        195
+      ],
+      "score": 1.0
     },
     {
       "code": "2-9",
       "title": "Governance structure and composition",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
+        "1.1 Sustainable Governance and Management",
         "6.1 Corporate Governance"
       ],
       "pages": [
+        16,
         157
       ],
       "score": 1.0
@@ -137,10 +151,12 @@
       "title": "Role of the highest governance body in overseeing the management of impacts",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "1.1 Sustainable Governance and Management"
+        "1.1 Sustainable Governance and Management",
+        "6.1 Corporate Governance"
       ],
       "pages": [
-        16
+        16,
+        157
       ],
       "score": 1.0
     },
@@ -244,9 +260,13 @@
       "code": "2-21",
       "title": "Annual total compensation ratio",
       "standard": "GRI 2: General Disclosures 2021",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "6.1 Corporate Governance"
+      ],
+      "pages": [
+        157
+      ],
+      "score": 1.0
     },
     {
       "code": "2-22",
@@ -265,9 +285,11 @@
       "title": "Policy commitments",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
+        "1.1 Sustainable Governance and Management",
         "6.3 Ethical Corporate Management"
       ],
       "pages": [
+        16,
         180
       ],
       "score": 1.0
@@ -277,9 +299,11 @@
       "title": "Embedding policy commitments",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
+        "1.1 Sustainable Governance and Management",
         "6.3 Ethical Corporate Management"
       ],
       "pages": [
+        16,
         180
       ],
       "score": 1.0
@@ -289,10 +313,12 @@
       "title": "Processes to remediate negative impacts",
       "standard": "GRI 2: General Disclosures 2021",
       "sections": [
-        "6.3 Ethical Corporate Management"
+        "6.3 Ethical Corporate Management",
+        "6.5 Service Quality & Customer Rights"
       ],
       "pages": [
-        180
+        180,
+        188
       ],
       "score": 1.0
     },
@@ -383,10 +409,12 @@
       "title": "Management of material topic",
       "standard": "GRI 3: Material Topics 2021",
       "sections": [
-        "1.2 Focus Areas & Blueprint of Sustainable Development"
+        "1.2 Focus Areas & Blueprint of Sustainable Development",
+        "1.3 Stakeholder Engagement"
       ],
       "pages": [
-        18
+        18,
+        22
       ],
       "score": 1.0
     },
@@ -408,11 +436,11 @@
       "standard": "GRI 201: Economic Performance 2016",
       "sections": [
         "2.1 Low-Carbon Economy",
-        "7.9 TCFD Index"
+        "6.2 Risk Management"
       ],
       "pages": [
         39,
-        224
+        161
       ],
       "score": 1.0
     },
@@ -468,17 +496,25 @@
       "code": "401-1",
       "title": "New employee hires and employee turnover",
       "standard": "GRI 401: Employment 2016",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "7.2 ESG Performance Data"
+      ],
+      "pages": [
+        195
+      ],
+      "score": 1.0
     },
     {
       "code": "401-2",
       "title": "Benefits provided to full-time employees that are not provided to temporary or part-time employees",
       "standard": "GRI 401: Employment 2016",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        101
+      ],
+      "score": 1.0
     },
     {
       "code": "401-3",
@@ -580,17 +616,25 @@
       "code": "403-9",
       "title": "Work-related injuries",
       "standard": "GRI 403: Occupational Health and Safety 2018",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "3.1 Health Promotion"
+      ],
+      "pages": [
+        74
+      ],
+      "score": 1.0
     },
     {
       "code": "404-1",
       "title": "Average hours of training per year per employee",
       "standard": "GRI 404: Training and Education 2016",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
+      "sections": [
+        "4.1 Workplace Empowerment"
+      ],
+      "pages": [
+        101
+      ],
+      "score": 1.0
     },
     {
       "code": "404-2",
@@ -620,14 +664,6 @@
       "code": "416-2",
       "title": "Incidents of non-compliance concerning the health and safety impacts of products and services",
       "standard": "GRI 416: Customer Health and Safety 2016",
-      "sections": [],
-      "pages": [],
-      "score": 0.0
-    },
-    {
-      "code": "418-1",
-      "title": "Substantiated complaints concerning breaches of customer privacy and losses of customer data",
-      "standard": "GRI 418: Customer Privacy 2016",
       "sections": [
         "6.5 Service Quality & Customer Rights"
       ],
@@ -635,14 +671,28 @@
         188
       ],
       "score": 1.0
+    },
+    {
+      "code": "418-1",
+      "title": "Substantiated complaints concerning breaches of customer privacy and losses of customer data",
+      "standard": "GRI 418: Customer Privacy 2016",
+      "sections": [
+        "6.5 Service Quality & Customer Rights",
+        "7.9 TCFD Index"
+      ],
+      "pages": [
+        188,
+        224
+      ],
+      "score": 1.0
     }
   ],
   "metrics_section": {
-    "precision": 0.82,
-    "recall": 0.6406,
-    "f1": 0.7193,
-    "tp": 41,
-    "fp": 9,
-    "fn": 23
+    "precision": 0.7206,
+    "recall": 0.7656,
+    "f1": 0.7424,
+    "tp": 49,
+    "fp": 19,
+    "fn": 15
   }
 }
