@@ -122,4 +122,5 @@ def evaluate_report(pages: list[PageText], year: str, root: Path, method: str = 
     metrics = evaluate(preds, load_ground_truth(appendix))
     metrics["year"] = year
     metrics["n_sections"] = len(sections)
+    metrics["predictions"] = preds
     return metrics
